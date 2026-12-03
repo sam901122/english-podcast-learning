@@ -1,0 +1,340 @@
+{
+  "id": "b00cc9f495d3aa33",
+  "title": "How your job hunt is affecting your mental health",
+  "description": "<p>We’ve spoken a lot about jobs and job hunting on the podcast this year. We’ve heard many stories about how you can often apply for so many and hear nothing back. So we wanted to look at how the job hunt is affecting your mental health and what you can do to protect it. </p><p>BBC Business reporter Emer Moreau talks us through the stats and explains why the number of people in unemployment is going up around the world. We hear your experiences and we get advice from psychologist Dr Pauline Tapping. </p><p>Instagram: @bbcwhatintheworld\nEmail: <a href=\"mailto:whatintheworld@bbc.co.uk\">whatintheworld@bbc.co.uk</a>\nWhatsApp: +44 330 12 33 22 6\nPresenter: Hannah Gelbart\nProducers: Emily Horler and Chelsea Coates\nVideo Producer: Benita Barden\nEditor: Verity Wilde</p>",
+  "publishedAt": "2026-12-03T14:30:00+00:00",
+  "bbcUrl": "http://www.bbc.co.uk/programmes/w3ct9958",
+  "summaryZh": "本集 BBC 節目《What in the World》探討求職過程對年輕人心理健康的影響。主持人 Hannah Gelbart 與 BBC 商業記者 Eimear Moreau 探討全球失業趨勢，指出 15 至 24 歲的年輕人中有四分之一屬於 NEET （未在業、未在學、未受訓）。節目分析了求職困難的原因，包括疫情後的招募凍結、 AI 削減初階職缺以及自動篩選履歷所帶來的打擊。求職者 Naya 與 Bea 分享投遞數百份履歷卻頻遭拒絕的焦慮，以及在 LinkedIn 上比較同儕帶來的壓力。心理學家 Pauline Tapping 博士則針對 ANTs （自動化負向思考）提供應對建議，鼓勵求職者透過視覺提醒提升自信。此外，節目也追蹤了先前關於「幽靈職缺」的聽眾與招募人員回饋。",
+  "summaryEn": "This episode of What in the World explores how the job hunt impacts young people's mental health amidst rising global unemployment and changing hiring practices. Host Hannah Gelbart and BBC business reporter Eimear Moreau discuss global statistics, noting that one in four people aged 15 to 24 globally are NEET (Not in Employment, Education, or Training). They highlight key challenges such as year-long job searches in several countries, AI eliminating entry-level roles, and candidate-screening algorithms that leave job seekers feeling rejected by machines. Job seekers Naya and Bea share their struggles with hundreds of applications, post-grad blues, and social comparison on LinkedIn. Finally, psychologist Dr. Pauline Tapping offers advice on countering automatic negative thoughts, while former recruiters share insights on the industry practice of posting ghost jobs to build talent pipelines.",
+  "studySets": {
+    "practical": {
+      "vocabulary": [
+        {
+          "word": "estimate",
+          "kkPhonetic": "/ˈɛstəˌmet/",
+          "partOfSpeech": "verb",
+          "level": "B1",
+          "meaningZh": "估計",
+          "example": "Globally, the UN estimates that 1 in 4 people aged between 15 and 24 is NEET.",
+          "highlight": "estimates"
+        },
+        {
+          "word": "vacancy",
+          "kkPhonetic": "/ˈvekənsɪ/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "職缺",
+          "example": "When you look at kind of in different countries the number of vacancies there are versus the number of people who are going for those vacancies, it turns job hunting into almost like a bloodsport.",
+          "highlight": "vacancies"
+        },
+        {
+          "word": "stigma",
+          "kkPhonetic": "/ˈstɪɡmə/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "污名",
+          "example": "If you're 18 or 20 or 22 and you can't find any job, even if you have, you know, never mind if you've been to university and you can't find a job that is suitable for your qualifications, you can't find any job, there is a huge sense of stigma and shame around that.",
+          "highlight": "stigma"
+        },
+        {
+          "word": "resilient",
+          "kkPhonetic": "/rɪˈzɪljənt/",
+          "partOfSpeech": "adjective",
+          "level": "B1",
+          "meaningZh": "有韌性的",
+          "example": "It's I think there's kind of a snowball effect where it's not really about young people not being resilient.",
+          "highlight": "resilient"
+        },
+        {
+          "word": "desperate",
+          "kkPhonetic": "/ˈdɛspərɪt/",
+          "partOfSpeech": "adjective",
+          "level": "B1",
+          "meaningZh": "絕望的",
+          "example": "You're kind of you're you're starting to feel desperate.",
+          "highlight": "desperate"
+        },
+        {
+          "word": "discouraging",
+          "kkPhonetic": "/dɪsˈkɝɪdʒɪŋ/",
+          "partOfSpeech": "adjective",
+          "level": "B1",
+          "meaningZh": "令人沮喪的",
+          "example": "You can spend months waiting to hear back for an interview, and when you're building up that hope of receiving that job offer, it can be really discouraging when you receive a rejection.",
+          "highlight": "discouraging"
+        },
+        {
+          "word": "routine",
+          "kkPhonetic": "/ruˈtin/",
+          "partOfSpeech": "noun",
+          "level": "A2",
+          "meaningZh": "日常慣例",
+          "example": "It's that loss of routine and scheduling and structure that you used to have in your college life.",
+          "highlight": "routine"
+        },
+        {
+          "word": "humiliating",
+          "kkPhonetic": "/hjuˈmɪlɪˌetɪŋ/",
+          "partOfSpeech": "adjective",
+          "level": "B1",
+          "meaningZh": "令人屈辱的",
+          "example": "And it is very disheartening, and some people have kind of called it humiliating, the idea that that no human is is reading your CV and is kind of screening you out before you've even had a chance to prove yourself.",
+          "highlight": "humiliating"
+        },
+        {
+          "word": "reminder",
+          "kkPhonetic": "/rɪˈmaɪndɚ/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "提示物",
+          "example": "It may be helpful to stick up reminders around your room to act as visual prompts to boost your confidence.",
+          "highlight": "reminders"
+        },
+        {
+          "word": "pipeline",
+          "kkPhonetic": "/ˈpaɪpˌlaɪn/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "管道",
+          "example": "So one of the recruiters who commented said that ghost jobs are to build a pipeline of candidates for any future situation if someone leaves the company and they need to refill.",
+          "highlight": "pipeline"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "hear back",
+          "highlight": "hearing back",
+          "meaningZh": "收到回覆",
+          "example": "And I want to thank you Jay for sharing that because we thought it's really important to talk about the mental health impact of the job hunt, of being rejected, of all these applications and not hearing back."
+        },
+        {
+          "phrase": "miss out on",
+          "highlight": "missed out on",
+          "meaningZh": "錯失",
+          "example": "People who were kind of maybe school age or maybe starting, you know, university, turning 18, you know, reaching adulthood, they missed out on a lot of really crucial kind of developmental stages."
+        },
+        {
+          "phrase": "move out",
+          "highlight": "move out",
+          "meaningZh": "搬出去",
+          "example": "People are kind of staying at home in their in their parents' house for longer than they would have previously because they can't afford to move out."
+        },
+        {
+          "phrase": "boost confidence",
+          "highlight": "boost your confidence",
+          "meaningZh": "增強信心",
+          "example": "It may be helpful to stick up reminders around your room to act as visual prompts to boost your confidence."
+        },
+        {
+          "phrase": "get in touch",
+          "highlight": "get in touch",
+          "meaningZh": "取得聯繫",
+          "example": "Now, if this is happening to you, if your job hunting and it's affecting your mental health, please do get in touch."
+        }
+      ]
+    },
+    "advanced": {
+      "vocabulary": [
+        {
+          "word": "developmental",
+          "kkPhonetic": "/dɪˌvɛləpˈmɛntəl/",
+          "partOfSpeech": "adjective",
+          "level": "B2",
+          "meaningZh": "發育的；發展的",
+          "example": "People who were kind of maybe school age or maybe starting, you know, university, turning 18, you know, reaching adulthood, they missed out on a lot of really crucial kind of developmental stages.",
+          "highlight": "developmental"
+        },
+        {
+          "word": "overstate",
+          "kkPhonetic": "/ˌoʊvɚˈstet/",
+          "partOfSpeech": "verb",
+          "level": "C1",
+          "meaningZh": "誇大；過分強調",
+          "example": "And I think the the impact on that of on those young people now really can't be overstated.",
+          "highlight": "overstated"
+        },
+        {
+          "word": "vacancy",
+          "kkPhonetic": "/ˈvekənsi/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "職缺；空缺",
+          "example": "When you look at kind of in different countries the number of vacancies there are versus the number of people who are going for those vacancies, it turns job hunting into almost like a bloodsport.",
+          "highlight": "vacancies"
+        },
+        {
+          "word": "stigma",
+          "kkPhonetic": "/ˈstɪɡmə/",
+          "partOfSpeech": "noun",
+          "level": "C1",
+          "meaningZh": "恥辱；污名",
+          "example": "And if you're 18 or 20 or 22 and you can't find any job, even if you have, you know, never mind if you've been to university and you can't find a job that is suitable for your qualifications, you can't find any job, there is a huge sense of stigma and shame around that.",
+          "highlight": "stigma"
+        },
+        {
+          "word": "disheartening",
+          "kkPhonetic": "/dɪsˈhɑrtnɪŋ/",
+          "partOfSpeech": "adjective",
+          "level": "C1",
+          "meaningZh": "令人沮喪的；使人洩氣的",
+          "example": "And it is very disheartening, and some people have kind of called it humiliating, the idea that that no human is is reading your CV and is kind of screening you out before you've even had a chance to prove yourself.",
+          "highlight": "disheartening"
+        },
+        {
+          "word": "humiliating",
+          "kkPhonetic": "/hjʊˈmɪliˌetɪŋ/",
+          "partOfSpeech": "adjective",
+          "level": "B2",
+          "meaningZh": "令人難堪的；屈辱的",
+          "example": "And it is very disheartening, and some people have kind of called it humiliating, the idea that that no human is is reading your CV and is kind of screening you out before you've even had a chance to prove yourself.",
+          "highlight": "humiliating"
+        },
+        {
+          "word": "qualification",
+          "kkPhonetic": "/ˌkwɑləfəˈkeʃən/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "資歷；資格",
+          "example": "And if you're 18 or 20 or 22 and you can't find any job, even if you have, you know, never mind if you've been to university and you can't find a job that is suitable for your qualifications, you can't find any job, there is a huge sense of stigma and shame around that.",
+          "highlight": "qualifications"
+        },
+        {
+          "word": "algorithm",
+          "kkPhonetic": "/ˈælɡəˌrɪðəm/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "演算法",
+          "example": "Comparison quite literally is the thief of joy because it's really easy to compare yourself to your peers and be a little bit more depressed about your own situation, especially when you open up LinkedIn, and the algorithm pushes to your feed everyone who's posting about getting a job at these companies that you're interested in.",
+          "highlight": "algorithm"
+        },
+        {
+          "word": "successive",
+          "kkPhonetic": "/səkˈsɛsɪv/",
+          "partOfSpeech": "adjective",
+          "level": "C1",
+          "meaningZh": "連續的；接連的",
+          "example": "Often when we're in a cycle of rejection or successive failures, our brain can become stuck in negative cycles of thinking.",
+          "highlight": "successive"
+        },
+        {
+          "word": "pipeline",
+          "kkPhonetic": "/ˈpaɪpˌlaɪn/",
+          "partOfSpeech": "noun",
+          "level": "C1",
+          "meaningZh": "人才儲備；管道",
+          "example": "So one of the recruiters who commented said that ghost jobs are to build a pipeline of candidates for any future situation if someone leaves the company and they need to refill.",
+          "highlight": "pipeline"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "hiring freeze",
+          "highlight": "hiring freeze",
+          "meaningZh": "人事凍結",
+          "example": "They maybe have more staff than they need, and they need to either make cuts or, you know, implement kind of a hiring freeze."
+        },
+        {
+          "phrase": "snowball effect",
+          "highlight": "snowball effect",
+          "meaningZh": "滾雪球效應",
+          "example": "Like it's I think there's kind of a snowball effect where it's not really about young people not being resilient."
+        },
+        {
+          "phrase": "one-size-fits-all",
+          "highlight": "one-size-fits-all",
+          "meaningZh": "通用的；一刀切的",
+          "example": "I think from conversations I've had with people, they find it very frustrating how there isn't really a one-size-fits-all approach among recruiters to using AI."
+        },
+        {
+          "phrase": "screen out",
+          "highlight": "screening you out",
+          "meaningZh": "篩選掉；淘汰",
+          "example": "And it is very disheartening, and some people have kind of called it humiliating, the idea that that no human is is reading your CV and is kind of screening you out before you've even had a chance to prove yourself."
+        },
+        {
+          "phrase": "miss out on",
+          "highlight": "missed out on",
+          "meaningZh": "錯失；錯過",
+          "example": "People who were kind of maybe school age or maybe starting, you know, university, turning 18, you know, reaching adulthood, they missed out on a lot of really crucial kind of developmental stages."
+        }
+      ]
+    },
+    "topic": {
+      "vocabulary": [
+        {
+          "word": "NEET",
+          "kkPhonetic": "/nit/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "指未在接受僱用、教育或培訓的青年族群（Not in Employment, Education, or Training 的複數），節目以此探討全球青年面臨的失業與就業停滯困境。",
+          "example": "They're called NEETs.",
+          "highlight": "NEETs"
+        },
+        {
+          "word": "bloodsport",
+          "kkPhonetic": "/ˈblʌdˌspɔrt/",
+          "partOfSpeech": "noun",
+          "level": "C2",
+          "meaningZh": "近乎殘酷的血腥競爭；節目中用來形容職缺稀少而求職者眾多時極度激烈的求職環境。",
+          "example": "When you look at kind of in different countries the number of vacancies there are versus the number of people who are going for those vacancies, it turns job hunting into almost like a bloodsport.",
+          "highlight": "bloodsport"
+        },
+        {
+          "word": "over-hiring",
+          "kkPhonetic": "/ˈovɚˌhaɪrɪŋ/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "過度招聘；節目中指企業在疫情期間過度擴編人手，導致如今需進行人事調整或裁員。",
+          "example": "There was also a lot of over-hiring during the COVID pandemic that a lot of companies are kind of correcting for now.",
+          "highlight": "over-hiring"
+        },
+        {
+          "word": "ghost",
+          "kkPhonetic": "/ɡost/",
+          "partOfSpeech": "verb",
+          "level": "B2",
+          "meaningZh": "被無故忽略或得不到回覆（被「已讀不回」）；在節目中指求職者投遞履歷或面試後遭雇主完全無視的情況。",
+          "example": "And the other thing is just that sense of rejection or being ghosted.",
+          "highlight": "ghosted"
+        },
+        {
+          "word": "recruiter",
+          "kkPhonetic": "/rɪˈkrutɚ/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "招聘人員／企業人資；節目中指決定是否採用AI系統來篩選求職者履歷的招募人員。",
+          "example": "I think from conversations I've had with people, they find it very frustrating how there isn't really a one-size-fits-all approach among recruiters to using AI.",
+          "highlight": "recruiters"
+        },
+        {
+          "word": "South Africa",
+          "kkPhonetic": "/saʊθ ˈæfrɪkə/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "南非；節目中提及其為青年從求職到順利就業平均需耗時超過12個月的國家之一。",
+          "example": "So South Africa, Slovakia, Greece, and Italy, the average time is over 12 months to get into work.",
+          "highlight": "South Africa"
+        },
+        {
+          "word": "Mexico",
+          "kkPhonetic": "/ˈmɛksɪˌko/",
+          "partOfSpeech": "noun",
+          "level": "A2",
+          "meaningZh": "墨西哥；節目中提及該國求職者平均只需1.2個月即可找到工作，為數據中平均就業時間最短的國家。",
+          "example": "It's lower in countries like Mexico, that's the lowest, the average time is 1.2 months, followed by the US, which is 2.2 months.",
+          "highlight": "Mexico"
+        },
+        {
+          "word": "Toronto",
+          "kkPhonetic": "/təˈrɑnto/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "多倫多；受訪求職者 Naya 居住的加拿大城市，她在此分享了一年半內投遞逾300份履歷的心路歷程。",
+          "example": "Hi, my name is Naya. I am from Toronto, Canada, and I would love to work in sustainability and international development.",
+          "highlight": "Toronto"
+        }
+      ]
+    }
+  },
+  "spotifyUrl": "https://open.spotify.com/episode/4bJnNvQQT5dihgY08mLiMm"
+}
