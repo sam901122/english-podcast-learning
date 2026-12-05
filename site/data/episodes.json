@@ -1,5 +1,12 @@
 [
   {
+    "id": "d9cff90d12055aca",
+    "title": "Is AI threatening online encryption?",
+    "publishedAt": "2026-12-04T14:30:00+00:00",
+    "bbcUrl": "http://www.bbc.co.uk/programmes/w3ct8q6m",
+    "summaryZh": "本集 BBC 節目《What in the World》探討人工智慧 AI 突破是否會對網路加密技術構成威脅。科技巨頭與美國國家安全局 NSA 警告，雖然 Anthropic 等公司發現理論上的加密缺陷，但實際上發動攻擊需要巨大算力，目前尚無立即風險。雖然量子電腦引發 Q-Day 隱憂，但科技公司已在推行後量子加密 PQC 技術。專家表示一般民眾現階段無須擔心訊息洩漏，應著重於防範網路釣魚等基礎安全管理。"
+  },
+  {
     "id": "b00cc9f495d3aa33",
     "title": "How your job hunt is affecting your mental health",
     "publishedAt": "2026-12-03T14:30:00+00:00",
