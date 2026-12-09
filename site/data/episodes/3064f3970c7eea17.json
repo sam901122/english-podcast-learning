@@ -1,0 +1,340 @@
+{
+  "id": "3064f3970c7eea17",
+  "title": "Why are we so obsessed with Spotify Wrapped?",
+  "description": "<p>Spotify Wrapped — Spotify’s year-end review of users’ most-played songs and artists — dropped on December 3. Within 24 hours more than 222 million people had “unwrapped” their year — and now that number has climbed to more than 316 million. Among the new components this year is the Audio Twin, a person somewhere else in the world whose music tastes most closely align with yours. </p><p>William Lee Adams, Mollie Perella and Leona Gasper from the What in the World team take a look at their own results. They also discuss “wrapped culture” — the trend of brands, from streaming services and grocery stores to language-learnings apps and fitness clubs, summing up your year. Why do brands do it? And why are we all so obsessed with this data?</p><p>Instagram: @bbcwhatintheworld\nEmail: <a href=\"mailto:whatintheworld@bbc.co.uk\">whatintheworld@bbc.co.uk</a>\nWhatsApp: +44 330 12 33 22 6\nPresenter: William Lee Adams \nProducer: Mollie Perella\nVideo Producer: Baldeep Chahal \nEditor: Verity Wilde</p>",
+  "publishedAt": "2026-12-08T14:30:00+00:00",
+  "bbcUrl": "http://www.bbc.co.uk/programmes/w3ct990s",
+  "summaryZh": "本集 BBC 節目《What in the World》探討 Spotify Wrapped 及其引發的年度數據總結文化。團隊成員分享各自的音樂收聽習慣與串流數據，並討論 Spotify 推出的音訊雙胞胎 Audio Twin 功能。節目進一步分析為何從語言學習軟體 Duolingo 到健身房等品牌都推出年度數據回顧，以及企業如何運用數據提升用戶黏著度，並探討大眾為何熱衷於分享與檢視這些個人數據。",
+  "summaryEn": "This episode of What in the World explores the phenomenon of Spotify Wrapped and the broader rise of 'wrapped culture.' Presenter William Lee Adams and team members Mollie Perella and Leona Gasper share their personal streaming habits and discuss features like the Audio Twin, which pairs listeners with music matchmates around the world. The team also examines why various brands—ranging from language-learning apps like Duolingo to supermarkets and fitness clubs—recap user data to boost engagement and brand loyalty, while exploring why people are so fascinated by sharing their annual data.",
+  "studySets": {
+    "practical": {
+      "vocabulary": [
+        {
+          "word": "digital",
+          "kkPhonetic": "/ˈdɪdʒətəl/",
+          "partOfSpeech": "adjective",
+          "level": "A2",
+          "meaningZh": "數位的",
+          "example": "This is of course Spotify's big digital rollout of what you've been listening to on the app.",
+          "highlight": "digital"
+        },
+        {
+          "word": "during",
+          "kkPhonetic": "/ˈdʊrɪŋ/",
+          "partOfSpeech": "preposition",
+          "level": "A2",
+          "meaningZh": "在……期間",
+          "example": "If you need a little pick-me-up during the day, just listen to that.",
+          "highlight": "during"
+        },
+        {
+          "word": "enjoy",
+          "kkPhonetic": "/ɪnˈdʒɔɪ/",
+          "partOfSpeech": "verb",
+          "level": "A2",
+          "meaningZh": "享受",
+          "example": "I haven't been sad this year, really, but I've just been really enjoying it.",
+          "highlight": "enjoying"
+        },
+        {
+          "word": "crazy",
+          "kkPhonetic": "/ˈkrezɪ/",
+          "partOfSpeech": "adjective",
+          "level": "A2",
+          "meaningZh": "瘋狂的",
+          "example": "That artist may have done some crazy stuff in the rest of the year, but I was listening at the start of the year, and now I just look guilty by association.",
+          "highlight": "crazy"
+        },
+        {
+          "word": "amazing",
+          "kkPhonetic": "/əˈmezɪŋ/",
+          "partOfSpeech": "adjective",
+          "level": "A2",
+          "meaningZh": "棒極了的",
+          "example": "He hasn't even released any music this year, but obviously we had the Super Bowl performance, we had his amazing world tour.",
+          "highlight": "amazing"
+        },
+        {
+          "word": "Spanish",
+          "kkPhonetic": "/ˈspænɪʃ/",
+          "partOfSpeech": "noun",
+          "level": "A2",
+          "meaningZh": "西班牙語",
+          "example": "I can't speak Spanish, but listening to his music is just like, I just love it.",
+          "highlight": "Spanish"
+        },
+        {
+          "word": "connect",
+          "kkPhonetic": "/kəˈnɛkt/",
+          "partOfSpeech": "verb",
+          "level": "A2",
+          "meaningZh": "建立聯繫",
+          "example": "Everyone wants to connect.",
+          "highlight": "connect"
+        },
+        {
+          "word": "product",
+          "kkPhonetic": "/ˈprɑdəkt/",
+          "partOfSpeech": "noun",
+          "level": "A2",
+          "meaningZh": "產品",
+          "example": "And buy more products.",
+          "highlight": "products"
+        },
+        {
+          "word": "location",
+          "kkPhonetic": "/loˈkeʃən/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "位置",
+          "example": "So it knows your location, it knows all those things about you.",
+          "highlight": "location"
+        },
+        {
+          "word": "alive",
+          "kkPhonetic": "/əˈlaɪv/",
+          "partOfSpeech": "adjective",
+          "level": "A2",
+          "meaningZh": "活著的",
+          "example": "I'm just glad you're still alive.",
+          "highlight": "alive"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "go through",
+          "highlight": "going through",
+          "meaningZh": "經歷",
+          "example": "But I don't want people to see it and think, \"Oh, Molly's going through some tough times.\""
+        },
+        {
+          "phrase": "look back at",
+          "highlight": "look back at",
+          "meaningZh": "回顧",
+          "example": "It's a nice way to look back at your year, isn't it?"
+        },
+        {
+          "phrase": "branch out",
+          "highlight": "branch out",
+          "meaningZh": "拓展領域",
+          "example": "So, basically, I need to branch out."
+        },
+        {
+          "phrase": "on repeat",
+          "highlight": "on repeat",
+          "meaningZh": "重複播放",
+          "example": "Like I just listen to the same things on repeat."
+        },
+        {
+          "phrase": "stick to",
+          "highlight": "stuck to",
+          "meaningZh": "堅持",
+          "example": "So you like discover new things, whereas I've just stuck to the same things I've been listening to for years, but anyway, we'll try."
+        }
+      ]
+    },
+    "advanced": {
+      "vocabulary": [
+        {
+          "word": "hesitation",
+          "kkPhonetic": "/ˌhɛzəˈteʃən/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "猶豫；躊躇",
+          "example": "I hear a bit of a hesitation and embarrassment in your voice, which kind of leads to another question, which is, do you guys willingly share your Spotify Wrapped with people online, Molly?",
+          "highlight": "hesitation"
+        },
+        {
+          "word": "pinpoint",
+          "kkPhonetic": "/ˈpɪnˌpɔɪnt/",
+          "partOfSpeech": "verb",
+          "level": "C1",
+          "meaningZh": "精確指出；確定",
+          "example": "There's so many singers who have misbehaved that it's going to be hard to pinpoint which one is on your playlist, so.",
+          "highlight": "pinpoint"
+        },
+        {
+          "word": "optics",
+          "kkPhonetic": "/ˈɑptɪks/",
+          "partOfSpeech": "noun",
+          "level": "C1",
+          "meaningZh": "（大眾或媒體的）觀感；形象",
+          "example": "Well, so much of what you're saying relates to optics.",
+          "highlight": "optics"
+        },
+        {
+          "word": "doppelgänger",
+          "kkPhonetic": "/ˈdɑpəlˌɡɛŋər/",
+          "partOfSpeech": "noun",
+          "level": "C2",
+          "meaningZh": "面貌極其相似的人；分身",
+          "example": "It is really cool that Spotify has enough data to identify your musical doppelgänger somewhere else in the world, but is it also a little creepy?",
+          "highlight": "doppelgänger"
+        },
+        {
+          "word": "exploit",
+          "kkPhonetic": "/ɪkˈsplɔɪt/",
+          "partOfSpeech": "verb",
+          "level": "B2",
+          "meaningZh": "利用；開發",
+          "example": "And then also how they can exploit that data to get us to listen longer, which is presumably part of their business motivation.",
+          "highlight": "exploit"
+        },
+        {
+          "word": "presumably",
+          "kkPhonetic": "/prɪˈzuməbli/",
+          "partOfSpeech": "adverb",
+          "level": "B2",
+          "meaningZh": "據推測；大概",
+          "example": "And then also how they can exploit that data to get us to listen longer, which is presumably part of their business motivation.",
+          "highlight": "presumably"
+        },
+        {
+          "word": "demographic",
+          "kkPhonetic": "/ˌdɛməˈɡræfɪk/",
+          "partOfSpeech": "noun",
+          "level": "C1",
+          "meaningZh": "人口統計數據；受眾族群",
+          "example": "So the reason is because of the different demographics.",
+          "highlight": "demographics"
+        },
+        {
+          "word": "chrysalis",
+          "kkPhonetic": "/ˈkrɪsəlɪs/",
+          "partOfSpeech": "noun",
+          "level": "C2",
+          "meaningZh": "蛹；蛹殼",
+          "example": "You are like the butterfly leaving the chrysalis.",
+          "highlight": "chrysalis"
+        },
+        {
+          "word": "hyperfixate",
+          "kkPhonetic": "/ˌhaɪpɚˈfɪkseɪt/",
+          "partOfSpeech": "verb",
+          "level": "C1",
+          "meaningZh": "過度專注；過度沉迷",
+          "example": "Basically, I just hyperfixate.",
+          "highlight": "hyperfixate"
+        },
+        {
+          "word": "narrative",
+          "kkPhonetic": "/ˈnærətɪv/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "敘事；故事觀感",
+          "example": "And certainly with Spotify, I'm often thinking about, \"Ooh, if I loop this song, it will be my number one and I want it to be my number one,\" because you want to create a narrative around yourself.",
+          "highlight": "narrative"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "guilty by association",
+          "highlight": "guilty by association",
+          "meaningZh": "因牽連而顯得有罪；遭連累",
+          "example": "That artist may have done some crazy stuff in the rest of the year, but I was listening at the start of the year, and now I just look guilty by association."
+        },
+        {
+          "phrase": "pick-me-up",
+          "highlight": "pick-me-up",
+          "meaningZh": "提神物；令人振奮的事物",
+          "example": "If you need a little pick-me-up during the day, just listen to that."
+        },
+        {
+          "phrase": "come into one's own",
+          "highlight": "coming into your own",
+          "meaningZh": "展現價值；發揮所長",
+          "example": "The final six weeks of the year you are coming into your own."
+        },
+        {
+          "phrase": "keep someone accountable",
+          "highlight": "keeping you accountable",
+          "meaningZh": "督促某人負起責任；要求恪守目標",
+          "example": "And I think, again, it's like brands trying to build more community with their users, also keeping you accountable, like we said, so that you go back like you'done with your fitness to try and get better next time."
+        },
+        {
+          "phrase": "branch out",
+          "highlight": "branch out",
+          "meaningZh": "涉足新領域；擴展範圍",
+          "example": "So, basically, I need to branch out."
+        }
+      ]
+    },
+    "topic": {
+      "vocabulary": [
+        {
+          "word": "streaming",
+          "kkPhonetic": "/ˈstrimɪŋ/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "串流（指透過網路即時播放音樂或影片的技術）",
+          "example": "They have a streaming service?",
+          "highlight": "streaming"
+        },
+        {
+          "word": "playlist",
+          "kkPhonetic": "/ˈpleˌlɪst/",
+          "partOfSpeech": "noun",
+          "level": "A2",
+          "meaningZh": "播放清單（串流音樂平台上收錄個人喜愛歌曲的列表）",
+          "example": "There's so many singers who have misbehaved that it's going to be hard to pinpoint which one is on your playlist, so.",
+          "highlight": "playlist"
+        },
+        {
+          "word": "reggaeton",
+          "kkPhonetic": "/ˌrɛɡeɪˈtoʊn/",
+          "partOfSpeech": "noun",
+          "level": "C1",
+          "meaningZh": "雷格頓音樂（融合雷鬼與嘻哈節奏的拉丁流行音樂流派）",
+          "example": "I'm thinking of reggaeton.",
+          "highlight": "reggaeton"
+        },
+        {
+          "word": "algorithm",
+          "kkPhonetic": "/ˈælɡəˌrɪðəm/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "演算法（串流平台根據聆聽數據進行內容與使用者推薦的運算系統）",
+          "example": "Yeah, one reason is simply that the algorithm feeds you to like-minded markets because there's more likelihood of overlap.",
+          "highlight": "algorithm"
+        },
+        {
+          "word": "Salford",
+          "kkPhonetic": "/ˈsɔlfərd/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "薩爾福德（英國城市，本集來賓 Leona 當時所連線的 BBC 辦公室所在地）",
+          "example": "She is in our Salford office outside of Manchester.",
+          "highlight": "Salford"
+        },
+        {
+          "word": "Perth",
+          "kkPhonetic": "/pɝθ/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "伯斯（澳洲城市，本集主持人 Molly 透過 Spotify Twin 功能配對到的音樂分身居住地）",
+          "example": "My twin is 23, they live in Perth, Australia, Sagittarius, and they usually listen in the afternoon.",
+          "highlight": "Perth"
+        },
+        {
+          "word": "Wuppertal",
+          "kkPhonetic": "/ˈvʊpɝˌtɑl/",
+          "partOfSpeech": "noun",
+          "level": "C1",
+          "meaningZh": "烏佩塔爾（德國城市，本集主持人另一位配對到的 Spotify 音樂分身所在地）",
+          "example": "They were in Wuppertal, Germany.",
+          "highlight": "Wuppertal"
+        },
+        {
+          "word": "Ghana",
+          "kkPhonetic": "/ˈɡɑnə/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "迦納（西非國家，主持人因公出差造訪該地，在計程車上聽到歌手 Shatta Wale 的歌曲並將其循環播放）",
+          "example": "And we went on a World Service trip to Ghana, and they were playing Shatta Wale in the cab, and so I looped him that entire trip.",
+          "highlight": "Ghana"
+        }
+      ]
+    }
+  },
+  "spotifyUrl": "https://open.spotify.com/episode/0ZmGHFip5FoS6xxHB6PA7c"
+}
