@@ -1,0 +1,340 @@
+{
+  "id": "04622d6c3a8d6aec",
+  "title": "What’s it like having Russia as a neighbour?",
+  "description": "<p>Drones, curfews and ships on fire. The war between Russia and Ukraine is increasingly being felt beyond the battlefield, with countries bordering Russia facing, or at least fearful, of the growing threat of instability and conflict.</p><p>Among them is Finland, which shares a 1,340-kilometre border with Russia - the longest of any NATO country. Its relationship with its powerful neighbour has always coloured Finnish life. But how has the war changed the way a new generation sees its future?</p><p>What in the World’s Emilia Jansson travels to Finland to speak to students about growing up in the shadow of the war, how safe they feel and what it means to live with the possibility of conflict on their doorstep.</p><p>Instagram: @bbcwhatintheworld\nEmail: <a href=\"mailto:whatintheworld@bbc.co.uk\">whatintheworld@bbc.co.uk</a>\nWhatsApp: +44 330 12 33 22 6\nPresenter: Hannah Gelbart\nProducers: Mollie Perella and Emilia Jansson\nEditor: Verity Wilde</p>",
+  "publishedAt": "2026-12-10T14:30:00+00:00",
+  "bbcUrl": "http://www.bbc.co.uk/programmes/w3ct9959",
+  "summaryZh": "本集 BBC 節目《What in the World》探討俄羅斯入侵烏克蘭對鄰國芬蘭造成的影響，以及當地年輕人在安全局勢緊張下的生活體驗與心態。自 2022 年俄烏戰爭爆發與 2023 年芬蘭加入 NATO 以來，芬蘭關閉對俄邊境，俄語族群也面臨更多限制與排擠。節目記者 Emilia Jansson 採訪當地高中生，了解他們對強制兵役、尋找防空洞及周邊安全事件的看法。儘管俄羅斯的潛在威脅已成為生活中的背景音，年輕人仍努力保持希望並積極規劃未來。",
+  "summaryEn": "In this episode of What in the World, host Hannah Gelbart and Finnish reporter Emilia Jansson discuss how Russia's invasion of Ukraine has affected everyday life and youth perspectives in Finland. Sharing a 1,340-kilometer border with Russia, Finland joined NATO in 2023 amid growing security concerns. The episode details border closures, rising hostility toward Russian speakers, and mandatory military service for Finnish men. Through interviews with high school students near Helsinki, Jansson explores how young people navigate safety precautions like finding bomb shelters while treating the persistent threat of conflict as background noise and remaining hopeful about their futures.",
+  "studySets": {
+    "practical": {
+      "vocabulary": [
+        {
+          "word": "property",
+          "kkPhonetic": "/`prɑpɚtɪ/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "房產",
+          "example": "Anyone who has links to Russia will face lots of scrutiny if they want to buy land or property.",
+          "highlight": "property"
+        },
+        {
+          "word": "nearly",
+          "kkPhonetic": "/`nɪrlɪ/",
+          "partOfSpeech": "adverb",
+          "level": "A2",
+          "meaningZh": "幾乎",
+          "example": "This affected nearly 2 million people, and since then, there's actually national guidelines on what to do if there's a drone alarm.",
+          "highlight": "nearly"
+        },
+        {
+          "word": "scared",
+          "kkPhonetic": "/skɛrd/",
+          "partOfSpeech": "adjective",
+          "level": "A2",
+          "meaningZh": "害怕的",
+          "example": "Last year when like the threats from Russia were still coming, I was a bit scared because there might be like some like bomb threats on like Finland through Russia when Finland joined NATO.",
+          "highlight": "scared"
+        },
+        {
+          "word": "difficult",
+          "kkPhonetic": "/`dɪfəkəlt/",
+          "partOfSpeech": "adjective",
+          "level": "A2",
+          "meaningZh": "困難的",
+          "example": "With banks, it's quite difficult nowadays to open like bank accounts, or like money transfer is very strict if you're Russian, so that's quite an inconvenient thing.",
+          "highlight": "difficult"
+        },
+        {
+          "word": "excited",
+          "kkPhonetic": "/ɪk`saɪtɪd/",
+          "partOfSpeech": "adjective",
+          "level": "A2",
+          "meaningZh": "興奮的",
+          "example": "So I plan to be a doctor in the army, so I'm quite excited to do something I love in the army and sort of help people.",
+          "highlight": "excited"
+        },
+        {
+          "word": "interested",
+          "kkPhonetic": "/`ɪntrəstɪd/",
+          "partOfSpeech": "adjective",
+          "level": "A2",
+          "meaningZh": "感興趣的",
+          "example": "I'm not really interested in dying young.",
+          "highlight": "interested"
+        },
+        {
+          "word": "future",
+          "kkPhonetic": "/`fjutʃɚ/",
+          "partOfSpeech": "noun",
+          "level": "A2",
+          "meaningZh": "未來",
+          "example": "There are these things, but you have to also just think about now and not so too negatively in the future.",
+          "highlight": "future"
+        },
+        {
+          "word": "safe",
+          "kkPhonetic": "/sef/",
+          "partOfSpeech": "adjective",
+          "level": "A2",
+          "meaningZh": "安全的",
+          "example": "The response from the authorities was that it is safe to travel out at sea.",
+          "highlight": "safe"
+        },
+        {
+          "word": "skin",
+          "kkPhonetic": "/skɪn/",
+          "partOfSpeech": "noun",
+          "level": "A2",
+          "meaningZh": "皮膚",
+          "example": "I always find my skin looks better after a hot sauna.",
+          "highlight": "skin"
+        },
+        {
+          "word": "survey",
+          "kkPhonetic": "/`sɝve/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "調查",
+          "example": "There's a survey done every two years on Russian speakers in Finland about their experience.",
+          "highlight": "survey"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "do business with",
+          "highlight": "doing business with",
+          "meaningZh": "與……做生意",
+          "example": "Companies who are still, you know, doing business with Russia are publicly shamed."
+        },
+        {
+          "phrase": "defend each other",
+          "highlight": "defend each other",
+          "meaningZh": "互相防衛",
+          "example": "Yes, NATO is a group of countries that agree to defend each other in case they're attacked."
+        },
+        {
+          "phrase": "be interested in",
+          "highlight": "interested in",
+          "meaningZh": "對……感興趣",
+          "example": "I was thinking about it for some time, and I was like, I might join. But I'm not really interested in actually fighting for Finland or fighting for any other country, for that matter."
+        },
+        {
+          "phrase": "look forward to",
+          "highlight": "look forward to",
+          "meaningZh": "期待",
+          "example": "I look forward to the experience of going to army and like gaining all all the knowledge and skills that you get from there, but I don't so much look forward to a war in like I go to military and right after I get sent to the front."
+        },
+        {
+          "phrase": "take responsibility for",
+          "highlight": "take responsibility for",
+          "meaningZh": "對……負起責任",
+          "example": "And this meant that the Finnish authorities had to take responsibility for the situation."
+        }
+      ]
+    },
+    "advanced": {
+      "vocabulary": [
+        {
+          "word": "hostility",
+          "kkPhonetic": "/hɑˈstɪlətɪ/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "敵意",
+          "example": "Borders have been closed, and Russians living in Finland say that they're feeling a lot more hostility towards them.",
+          "highlight": "hostility"
+        },
+        {
+          "word": "scrutiny",
+          "kkPhonetic": "/ˈskrutənɪ/",
+          "partOfSpeech": "noun",
+          "level": "C1",
+          "meaningZh": "嚴格審查",
+          "example": "Anyone who has links to Russia will face lots of scrutiny if they want to buy land or property.",
+          "highlight": "scrutiny"
+        },
+        {
+          "word": "conscription",
+          "kkPhonetic": "/kənˈskrɪpʃən/",
+          "partOfSpeech": "noun",
+          "level": "C2",
+          "meaningZh": "徵兵；服兵役",
+          "example": "And so we spoke about the borders closing, conscription, and lots of other things.",
+          "highlight": "conscription"
+        },
+        {
+          "word": "assurance",
+          "kkPhonetic": "/əˈʃʊrəns/",
+          "partOfSpeech": "noun",
+          "level": "C1",
+          "meaningZh": "安心；保證",
+          "example": "However, as time progressed, during school, we got introduced to like where we can find our nearest like bomb shelters, and they kind of gave us some like assurance that we shouldn't be too scared.",
+          "highlight": "assurance"
+        },
+        {
+          "word": "discriminate",
+          "kkPhonetic": "/dɪˈskrɪməˌnet/",
+          "partOfSpeech": "verb",
+          "level": "B2",
+          "meaningZh": "遭受歧視",
+          "example": "The latest one came out this autumn, and it says that people who felt like they were discriminated against because they were speaking Russian had increased from 26% to 30% over the past two years.",
+          "highlight": "discriminated"
+        },
+        {
+          "word": "mandatory",
+          "kkPhonetic": "/ˈmændəˌtɔrɪ/",
+          "partOfSpeech": "adjective",
+          "level": "C1",
+          "meaningZh": "強制性的；義務的",
+          "example": "Yes, so Finland has mandatory military conscription.",
+          "highlight": "mandatory"
+        },
+        {
+          "word": "patriotism",
+          "kkPhonetic": "/ˈpetrɪətˌɪzəm/",
+          "partOfSpeech": "noun",
+          "level": "C1",
+          "meaningZh": "愛國情操",
+          "example": "I got a really strong sense of patriotism from that.",
+          "highlight": "patriotism"
+        },
+        {
+          "word": "incursion",
+          "kkPhonetic": "/ɪnˈkɝʒən/",
+          "partOfSpeech": "noun",
+          "level": "C2",
+          "meaningZh": "侵犯；侵入",
+          "example": "But countries that are bordering Russia or Ukraine are feeling more the impact of the war, you know, with drone incursions and falling debris.",
+          "highlight": "incursions"
+        },
+        {
+          "word": "fortify",
+          "kkPhonetic": "/ˈfɔrtəˌfaɪ/",
+          "partOfSpeech": "verb",
+          "level": "C1",
+          "meaningZh": "築防禦工事；加固",
+          "example": "So, there was a story a few weeks ago about how Russia was fortifying near the border to Finland.",
+          "highlight": "fortifying"
+        },
+        {
+          "word": "revitalize",
+          "kkPhonetic": "/riˈvaɪtəlˌaɪz/",
+          "partOfSpeech": "verb",
+          "level": "C1",
+          "meaningZh": "恢復生機的",
+          "example": "Yeah, me too. I just feel refreshed, revitalized, and ready to take on the world.",
+          "highlight": "revitalized"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "full-scale invasion",
+          "highlight": "full-scale invasion",
+          "meaningZh": "全面入侵",
+          "example": "The relationship between the two countries has become a lot more tense since Russia launched its full-scale invasion of Ukraine in 2022."
+        },
+        {
+          "phrase": "background noise",
+          "highlight": "background noise",
+          "meaningZh": "背景雜音（指常態干擾）",
+          "example": "So some of them were using terms like background noise, and it seems like it's become a lot more a part of their daily life."
+        },
+        {
+          "phrase": "make the headlines",
+          "highlight": "make the headlines",
+          "meaningZh": "登上新聞頭條",
+          "example": "But what did make the headlines was an attack on a ship."
+        },
+        {
+          "phrase": "airspace violation",
+          "highlight": "airspace violations",
+          "meaningZh": "領空侵犯",
+          "example": "And actually at the end of November, NATO held an emergency meeting to discuss the amount of airspace violations that keep on happening by Russia into their territory."
+        },
+        {
+          "phrase": "take on the world",
+          "highlight": "take on the world",
+          "meaningZh": "迎向世界的挑戰",
+          "example": "Yeah, me too. I just feel refreshed, revitalized, and ready to take on the world."
+        }
+      ]
+    },
+    "topic": {
+      "vocabulary": [
+        {
+          "word": "cyberattack",
+          "kkPhonetic": "/ˈsaɪbɚəˌtæk/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "網路攻擊",
+          "example": "Oh yeah, no, the tensions, especially Estonia closing their border as well, and all the cyberattacks on frigates and the cables being cut under the sea.",
+          "highlight": "cyberattacks"
+        },
+        {
+          "word": "frigate",
+          "kkPhonetic": "/ˈfrɪɡɪt/",
+          "partOfSpeech": "noun",
+          "level": "C1",
+          "meaningZh": "巡防艦；護衛艦",
+          "example": "Oh yeah, no, the tensions, especially Estonia closing their border as well, and all the cyberattacks on frigates and the cables being cut under the sea.",
+          "highlight": "frigates"
+        },
+        {
+          "word": "artillery",
+          "kkPhonetic": "/ɑrˈtɪlərɪ/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "火砲；重型武器",
+          "example": "So, for me, a lot of my friends already went to military, so I've heard horror stories from them, such as walking for 55 km with like heavy artillery.",
+          "highlight": "artillery"
+        },
+        {
+          "word": "airspace",
+          "kkPhonetic": "/ˈɛrˌspes/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "領空",
+          "example": "And actually at the end of November, NATO held an emergency meeting to discuss the amount of airspace violations that keep on happening by Russia into their territory.",
+          "highlight": "airspace"
+        },
+        {
+          "word": "Espoo",
+          "kkPhonetic": "/ˈɛspoʊ/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "埃斯波（芬蘭南部城市，位於赫爾辛基旁，為記者採訪當地青年處境的地方）",
+          "example": "This is a much more serious topic, and you just got back from Espoo, which is the city next to Helsinki.",
+          "highlight": "Espoo"
+        },
+        {
+          "word": "Helsinki",
+          "kkPhonetic": "/hɛlˈsɪŋkɪ/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "赫爾辛基（芬蘭首都，其地區曾因無人機警報而要求居民居家避難數小時）",
+          "example": "So in May, there was a drone alarm where people in the Helsinki region weren't allowed to leave their homes for quite a few hours.",
+          "highlight": "Helsinki"
+        },
+        {
+          "word": "South Karelia",
+          "kkPhonetic": "/saʊθ kəˈriːliə/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "南卡累利阿（芬蘭鄰近俄羅斯邊境地區，因關閉邊境而承受重大觀光收入損失）",
+          "example": "The area near Russia called South Karelia says they're losing 1 million euros a day in the loss of tourist income, and people near the border that used to travel and live in between both countries, you know, they were friends, they were family, that's all gone.",
+          "highlight": "South Karelia"
+        },
+        {
+          "word": "Gulf of Finland",
+          "kkPhonetic": "/ɡʌlf ʌv ˈfɪnlənd/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "芬蘭灣（位於芬蘭南方的海域，節目提到一艘俄羅斯船隻在此遭烏克蘭無人機擊中並起火漂流）",
+          "example": "So a Russian ship was hit by Ukrainian drones in the Gulf of Finland.",
+          "highlight": "Gulf of Finland"
+        }
+      ]
+    }
+  },
+  "spotifyUrl": "https://open.spotify.com/episode/5BfqBI9ubR0DUbxaby8lmA"
+}
