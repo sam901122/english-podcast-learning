@@ -43,9 +43,10 @@ jobs:
           TRANSCRIPTION_MODEL: gemini-3.6-flash
           ANALYSIS_MODEL: gemini-3.6-flash
           WORD_FORM_MODEL: gemini-3.6-flash
+          PODCAST_SCHEDULE: ${{ github.event.schedule }}
         run: |
           set +e
-          python scripts/update_podcast.py 2>&1 | tee /tmp/podcast-update.log
+          python -u scripts/update_podcast.py 2>&1 | tee /tmp/podcast-update.log
           status=${PIPESTATUS[0]}
           if [ "$status" -ne 0 ]; then
             message=$(tail -n 1 /tmp/podcast-update.log | sed 's/%/%25/g; s/\r/%0D/g; s/\n/%0A/g')
@@ -57,6 +58,14 @@ jobs:
           else
             echo "updated=false" >> "$GITHUB_OUTPUT"
           fi
+      - name: Preserve diagnostic log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: podcast-diagnostics-${{ github.run_id }}-${{ github.run_attempt }}
+          path: /tmp/podcast-update.log
+          if-no-files-found: ignore
+          retention-days: 14
       - name: Commit generated notes
         if: steps.podcast.outputs.updated == 'true'
         run: |

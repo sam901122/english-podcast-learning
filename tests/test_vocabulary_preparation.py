@@ -142,15 +142,12 @@ class MainTests(unittest.TestCase):
     @patch("scripts.update_podcast.load_index")
     @patch("scripts.update_podcast.fetch")
     @patch("scripts.update_podcast.parse_feed")
-    def test_stops_when_latest_episode_is_already_known(self, parse_feed, fetch, load_index):
+    def test_stops_when_first_ten_episodes_are_already_known(self, parse_feed, fetch, load_index):
         from scripts.update_podcast import main
 
         fetch.return_value = b"feed"
-        parse_feed.return_value = [
-            {"id": "latest", "title": "Latest episode"},
-            {"id": "older", "title": "Older unprocessed episode"},
-        ]
-        load_index.return_value = [{"id": "latest"}]
+        parse_feed.return_value = [{"id": f"episode-{i}"} for i in range(11)]
+        load_index.return_value = parse_feed.return_value[:10]
 
         with (
             patch("sys.argv", ["update_podcast.py"]),
@@ -162,6 +159,44 @@ class MainTests(unittest.TestCase):
         self.assertEqual(result, 0)
         spotify_lookup.assert_not_called()
         gemini_client.assert_not_called()
+
+    @patch("scripts.update_podcast.SKIPPED_EPISODES_FILE")
+    @patch("scripts.update_podcast.load_index")
+    @patch("scripts.update_podcast.fetch")
+    @patch("scripts.update_podcast.parse_feed")
+    @patch("scripts.update_podcast.log_event")
+    def test_selects_one_episode_in_feed_order(self, log_event, parse_feed, fetch, load_index, skipped_file):
+        from scripts.update_podcast import main
+
+        fetch.return_value = b"feed"
+        parse_feed.return_value = [
+            {"id": f"episode-{i}", "title": f"Episode {i}"} for i in range(11)
+        ]
+        skipped_file.read_text.return_value = '["episode-1", "episode-10"]'
+        for indexed, offset, selected in (
+            ([], None, 0),
+            ([{"id": "episode-0"}], None, 2),
+            (parse_feed.return_value[:9], None, 9),
+            ([{"id": "episode-0"}], 0, 0),
+            ([], 10, 10),
+        ):
+            with self.subTest(indexed=indexed, offset=offset):
+                load_index.return_value = indexed
+                args = ["update_podcast.py", "--dry-run"]
+                if offset is not None:
+                    args.extend(["--episode-offset", str(offset)])
+                log_event.reset_mock()
+
+                with patch("sys.argv", args):
+                    self.assertEqual(main(), 0)
+
+                selected_events = [
+                    event.kwargs for event in log_event.call_args_list if event.args == ("episode_selected",)
+                ]
+                self.assertEqual(
+                    selected_events,
+                    [{"episode_id": f"episode-{selected}", "title": f"Episode {selected}"}],
+                )
 
 
 class VocabularyPreparationTests(unittest.TestCase):
