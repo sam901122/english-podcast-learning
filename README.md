@@ -12,18 +12,27 @@ static site to GitHub Pages. Audio and full transcripts are not committed to the
 
 1. In the GitHub repository, open **Settings → Secrets and variables → Actions**.
 2. Create repository secrets named `GEMINI_FREE_API_KEY` and `GEMINI_PAID_API_KEY`.
-   Each Gemini operation tries the free key up to three times, waiting 30 seconds between failures.
-   After three failures it switches immediately to the paid key for up to three attempts, also
-   30 seconds apart. If those fail, the entire flow exits with an error before saving notes.
-   This policy applies to all operation errors, including invalid or empty model responses.
-   Each new operation starts with the free key again. Each HTTP request has a 180-second timeout;
-   SDK retries are disabled so provider `Retry-After` headers cannot cause hidden long sleeps.
-   Transcription attempts include upload and best-effort cleanup, so an attempt can contain
-   multiple HTTP requests. Cleanup failures are logged without retrying successful generation.
+   Each AI operation tries the free key up to three times, then the paid key up to three times.
+   Failed attempts wait 30 seconds before the next attempt, including when switching keys.
+   Exception: an explicit free-quota exhaustion error skips remaining free attempts and switches
+   to the paid key immediately, without sleeping. A bare 429 still uses the normal retry delay.
+   Paid attempts retain the three-attempt limit and 30-second retry delay. If no paid key is
+   configured, free-quota exhaustion raises an error immediately.
+   Daily rate-limit errors (such as "20 requests per day") also trigger immediate paid fallback.
+   Gemini HTTP requests have a 120-second timeout, and SDK-level retries are disabled.
+   The SDK version is pinned because Interactions uses its own retry configuration.
+   Retries stop as soon as an attempt succeeds; if all six fail, the update raises an error.
+   This adds at most 150 seconds of retry waiting per operation, excluding request duration.
+   For local runs without a paid key, it raises an error after three failed free attempts.
+   Actions streams timestamped progress immediately: each AI operation logs its model, key tier,
+   attempt number, duration, and errors, with a waiting message every 30 seconds while blocked.
+   Audio download, Gemini upload/cleanup, validation, and saving are timed separately.
+   Retry waits are explicitly logged. An attempt may include separate upload, generation,
+   and cleanup requests, so its total duration can exceed the per-request timeout.
 3. Open **Settings → Pages** and select **GitHub Actions** as the deployment source.
 4. Run **Actions → Update daily podcast → Run workflow** once.
 
-The default feed is `https://podcasts.files.bbci.co.uk/w13xtvrv.rss`. The update is scheduled at 06:05 and 08:05
+The default feed is `https://podcasts.files.bbci.co.uk/w13xtvrv.rss`. The update runs at 08:00
 Asia/Taipei, Tuesday through Saturday. Both can be changed in the workflow or with the
 `PODCAST_FEED_URL` environment variable.
 
@@ -32,14 +41,6 @@ playable RSS entries in feed order against the IDs in `site/data/episodes.json`.
 one episode, starting with the newest and picking up an older missing episode once newer ones are
 indexed. Add episode IDs as strings to `scripts/skipped_episode_ids.json` to exclude them from
 automatic selection. Pushing code does not trigger podcast processing.
-
-Logs stream immediately and include UTC timestamps, run identity, pipeline stages, models, key
-tier (never the key), attempt counts, durations, provider errors, available request IDs and
-Retry-After headers, and fallback decisions. Prompts, audio and transcripts are not deliberately
-logged. Error messages are capped and API keys are redacted. The workflow preserves the log as
-a `podcast-diagnostics` artifact for 14 days, including on failure. The Gemini SDK is pinned
-because its Interactions retry configuration differs from the Files API; transport tests guard
-against hidden retries when upgrading it.
 
 ## Local feed check
 

@@ -9,9 +9,8 @@ import os
 import re
 import sys
 import tempfile
+import threading
 import time
-from contextlib import contextmanager
-from importlib.metadata import version
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -31,6 +30,8 @@ SPOTIFY_EMBED_URL = f"https://open.spotify.com/embed/show/{SPOTIFY_SHOW_ID}"
 USER_AGENT = "english-podcast-learning-project/1.0"
 DEFAULT_GEMINI_MODEL = "gemini-3.6-flash"
 DEFAULT_GEMINI_WORD_FORM_MODEL = "gemini-3.6-flash"
+HEARTBEAT_INTERVAL_SECONDS = 30
+AI_REQUEST_TIMEOUT_MS = 120_000
 SUMMARY_ZH_PREFIX = "本集 BBC 節目《What in the World》探討"
 STUDY_LEVELS = {
     "practical": {
@@ -60,54 +61,57 @@ STUDY_LEVELS = {
 }
 
 
-MAX_ATTEMPTS = 3
-RETRY_DELAY_SECONDS = 30
-REQUEST_TIMEOUT_MS = 180_000
-_SECRET_VALUES: set[str] = set()
+def log(message: str) -> None:
+    timestamp = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    print(f"[{timestamp}] {message}", flush=True)
 
 
-class GeminiAttemptsExhausted(RuntimeError):
-    """Fatal provider failure that must never be treated as an optional enrichment failure."""
-
-
-def redact(value: object) -> str:
-    text = str(value)
-    for secret in _SECRET_VALUES:
-        text = text.replace(secret, "[REDACTED]")
-    return re.sub(r"AIza[\w-]+", "[REDACTED]", text)
-
-
-def log_event(event: str, **fields) -> None:
-    """Flush structured, UTC-stamped diagnostics even when stdout is piped to tee."""
-    print(redact(json.dumps({"time": datetime.now(timezone.utc).isoformat(),
-                            "event": event, **fields}, default=str)), flush=True)
-
-
-def error_details(error: Exception) -> dict:
-    response = getattr(error, "response", None)
-    headers = getattr(response, "headers", {}) or {}
-    return {
-        "error_type": type(error).__name__,
-        "error": redact(error)[:2000],
-        "status": getattr(response, "status_code", None) or getattr(error, "code", None),
-        "retry_after": headers.get("retry-after"),
-        "retry_after_ms": headers.get("retry-after-ms"),
-        "request_id": headers.get("x-request-id") or headers.get("x-goog-request-id"),
-    }
-
-
-@contextmanager
-def diagnostic_stage(name: str):
+def run_logged(label, operation, *args, **kwargs):
+    """Report elapsed time even while a blocking operation has not returned."""
     started = time.monotonic()
-    log_event("stage_start", stage=name)
+    finished = threading.Event()
+
+    def heartbeat():
+        while not finished.wait(HEARTBEAT_INTERVAL_SECONDS):
+            log(f"WAITING {label}; elapsed={time.monotonic() - started:.1f}s")
+
+    log(f"START {label}")
+    reporter = threading.Thread(target=heartbeat, daemon=True)
+    reporter.start()
     try:
-        yield
-    except Exception as error:
-        log_event("stage_failed", stage=name, elapsed_seconds=round(time.monotonic() - started, 3),
-                  **error_details(error))
+        result = operation(*args, **kwargs)
+    except BaseException as error:
+        finished.set()
+        reporter.join()
+        log(f"FAILED {label}; elapsed={time.monotonic() - started:.1f}s; "
+            f"{type(error).__name__}: {error}")
         raise
     else:
-        log_event("stage_success", stage=name, elapsed_seconds=round(time.monotonic() - started, 3))
+        finished.set()
+        reporter.join()
+        log(f"DONE {label}; elapsed={time.monotonic() - started:.1f}s")
+        return result
+
+
+class GeminiRequestError(RuntimeError):
+    """All configured Gemini request attempts have failed."""
+
+
+def is_quota_exhausted(error: Exception) -> bool:
+    """Require explicit quota evidence; a bare 429 can be a temporary rate limit."""
+    status = getattr(error, "status_code", None) or getattr(error, "code", None)
+    if isinstance(status, int) and status != 429:
+        return False
+    details = getattr(error, "body", None) or getattr(error, "response_json", None)
+    message = f"{error} {json.dumps(details, default=str) if details else ''}".casefold()
+    explicit_quota = "quota" in message and any(
+        marker in message for marker in ("exceed", "exhaust", "ran out", "depleted")
+    )
+    daily_limit = "limit" in message and "exceed" in message and any(
+        marker in message for marker in ("per day", "per_day", "perday", "daily")
+    )
+    short_term_limit = any(marker in message for marker in ("per minute", "per_minute", "perminute"))
+    return daily_limit or (explicit_quota and not short_term_limit)
 
 
 class GeminiClient:
@@ -115,59 +119,51 @@ class GeminiClient:
 
     def __init__(self, free_api_key: str, paid_api_key: str | None = None) -> None:
         from google import genai
-        from google.genai import types
 
-        _SECRET_VALUES.update(key for key in (free_api_key, paid_api_key) if key)
-
+        # Keep retry counts and delays under our control, including SDK retries.
         def create_client(key):
-            client = genai.Client(api_key=key, http_options=types.HttpOptions(
-                timeout=REQUEST_TIMEOUT_MS, retry_options=types.HttpRetryOptions(attempts=1)))
-            # Interactions has a separate retry engine. In the pinned SDK, attempts=0
-            # is normalized to 1 by the files client and still permits an interaction
-            # retry (including an unbounded Retry-After sleep). Disable it explicitly.
-            client.interactions.sdk_configuration.retry_config = None
+            client = genai.Client(api_key=key, http_options={
+                "timeout": AI_REQUEST_TIMEOUT_MS,
+                "retry_options": {"attempts": 1},
+            })
+            # Interactions has a separate retry implementation in google-genai.
+            # Disable it too, so only our loop controls retries and waiting.
+            client.interactions.sdk_configuration.retry_config.strategy = "none"
             return client
 
         self._free_client = create_client(free_api_key)
         self._paid_client = create_client(paid_api_key) if paid_api_key else None
-        self._operation_id = 0
-        log_event("gemini_config", sdk_version=version("google-genai"),
-                  attempts_per_key=MAX_ATTEMPTS, retry_delay_seconds=RETRY_DELAY_SECONDS,
-                  http_timeout_ms=REQUEST_TIMEOUT_MS, sdk_retries=False,
-                  paid_key_configured=bool(paid_api_key))
 
-    def _with_fallback(self, operation, *, name: str, model: str):
-        self._operation_id += 1
-        context = {"operation_id": self._operation_id, "operation": name, "model": model}
-        for tier, client in (("free", self._free_client), ("paid", self._paid_client)):
-            if client is None:
-                continue
-            if tier == "paid":
-                log_event("fallback_to_paid", **context)
-            for attempt in range(1, MAX_ATTEMPTS + 1):
-                fields = {**context, "tier": tier, "attempt": attempt, "max_attempts": MAX_ATTEMPTS}
-                started = time.monotonic()
-                log_event("attempt_start", **fields)
+    def _with_fallback(self, operation, label="AI request"):
+        clients = [("free", self._free_client)]
+        if self._paid_client is not None:
+            clients.append(("paid", self._paid_client))
+        completed_attempts = 0
+        for tier_index, (tier, client) in enumerate(clients):
+            for attempt in range(1, 4):
+                attempt_label = f"{label}; tier={tier}; attempt={attempt}/3"
                 try:
-                    result = operation(client)
+                    return run_logged(attempt_label, operation, client)
                 except Exception as error:
-                    log_event("attempt_failed", **fields,
-                              elapsed_seconds=round(time.monotonic() - started, 3),
-                              **error_details(error))
-                    if attempt == MAX_ATTEMPTS:
-                        if tier == "paid" or self._paid_client is None:
-                            raise GeminiAttemptsExhausted(
-                                f"{name} failed after {MAX_ATTEMPTS} {tier} attempts; "
-                                "stopping the pipeline") from error
+                    completed_attempts += 1
+                    if tier == "free" and is_quota_exhausted(error):
+                        if self._paid_client is None:
+                            raise GeminiRequestError(
+                                f"Free quota exhausted after {completed_attempts} attempts; "
+                                "no paid key configured"
+                            ) from error
+                        log(f"FALLBACK {label}; free quota exhausted; switching to paid immediately without sleeping")
                         break
-                    log_event("retry_wait", **fields, seconds=RETRY_DELAY_SECONDS)
-                    time.sleep(RETRY_DELAY_SECONDS)
-                else:
-                    log_event("attempt_success", **fields,
-                              elapsed_seconds=round(time.monotonic() - started, 3))
-                    return result
+                    if tier_index == len(clients) - 1 and attempt == 3:
+                        raise GeminiRequestError(
+                            f"Gemini failed after {completed_attempts} attempts: {error}"
+                        ) from error
+                    next_tier, next_attempt = (tier, attempt + 1) if attempt < 3 else ("paid", 1)
+                    log(f"RETRY {label}; waiting 30s before {next_tier} attempt {next_attempt}/3")
+                    time.sleep(30)
 
-    def generate_json(self, *, prompt: str, schema: dict, model: str | None = None) -> dict:
+    def generate_json(self, *, prompt: str, schema: dict, model: str | None = None,
+                      operation_name: str = "structured response") -> dict:
         model = model or os.getenv("ANALYSIS_MODEL", DEFAULT_GEMINI_MODEL)
         def request(client):
             response = client.interactions.create(
@@ -183,14 +179,14 @@ class GeminiClient:
                 raise RuntimeError("Gemini returned an empty structured response")
             return json.loads(response.output_text)
 
-        return self._with_fallback(request, name="generate_json", model=model)
+        return self._with_fallback(request, f"AI {operation_name}; model={model}")
 
     def transcribe(self, audio_path: Path) -> str:
         model = os.getenv("TRANSCRIPTION_MODEL", DEFAULT_GEMINI_MODEL)
         def request(client):
-            with diagnostic_stage("audio_upload"):
-                uploaded = client.files.upload(file=audio_path)
+            uploaded = run_logged("Audio upload to Gemini", client.files.upload, file=audio_path)
             try:
+                log(f"Sending transcription request; model={model}")
                 response = client.interactions.create(
                     model=model,
                     input=[
@@ -206,15 +202,15 @@ class GeminiClient:
                 )
                 if not response.output_text:
                     raise RuntimeError("Gemini returned an empty transcription")
+                log(f"Transcription received; characters={len(response.output_text)}")
                 return response.output_text.strip()
             finally:
                 try:
-                    with diagnostic_stage("audio_cleanup"):
-                        client.files.delete(name=uploaded.name)
+                    run_logged("Temporary Gemini upload cleanup", client.files.delete, name=uploaded.name)
                 except Exception as error:
-                    log_event("cleanup_warning", **error_details(error))
+                    print(f"Could not delete the temporary Gemini upload: {error}")
 
-        return self._with_fallback(request, name="transcribe", model=model)
+        return self._with_fallback(request, f"AI transcription; model={model}")
 
 
 def text_of(element: ET.Element | None, default: str = "") -> str:
@@ -308,9 +304,9 @@ def find_spotify_episode_url(episode: dict) -> str:
         spotify_id = entity.get("id", "")
         if title_matches and date_matches and expected_show and re.fullmatch(r"[A-Za-z0-9]+", spotify_id):
             return f"https://open.spotify.com/episode/{spotify_id}"
-        log_event("spotify_no_match")
+        print("Spotify did not return a matching latest episode; continuing without a link.")
     except Exception as error:
-        log_event("spotify_warning", **error_details(error))
+        print(f"Spotify lookup failed; continuing without a link: {error}")
     return ""
 
 
@@ -353,14 +349,16 @@ BBC description: {episode['description']}
 Transcript:
 {transcript}
 """
-    segments = client.generate_json(prompt=prompt, schema=schema["schema"])["segments"]
+    segments = client.generate_json(
+        prompt=prompt, schema=schema["schema"], operation_name="advertising detection"
+    )["segments"]
     cleaned = transcript
     for segment in segments:
         exact_segment = segment.strip()
         if exact_segment and exact_segment in cleaned:
             cleaned = cleaned.replace(exact_segment, "", 1)
         elif exact_segment:
-            log_event("advertising_segment_ignored", reason="Not an exact transcript match")
+            print("Ignoring an advertising segment that was not copied exactly from the transcript.")
     return re.sub(r"\s+", " ", cleaned).strip()
 
 
@@ -394,7 +392,7 @@ BBC description: {episode['description']}
 Transcript:
 {transcript}
 """
-    return client.generate_json(prompt=prompt, schema=schema["schema"])
+    return client.generate_json(prompt=prompt, schema=schema["schema"], operation_name="episode summary")
 
 
 def analyze_study_level(
@@ -478,10 +476,8 @@ in this podcast episode, rather than merely translating its name. Excluded pract
 
 Every vocabulary `word` must be the exact surface form that appears in its `example`; do not convert it to
 a dictionary form yet. {phrase_instructions}
-Each `example` must be one complete sentence from the transcript. Remove empty fillers such as "ummm"
-and "uh", stutters, accidental repetitions, and false starts. Otherwise preserve the original wording
-and meaning. Keep the exact vocabulary word or phrase highlight in the cleaned sentence.
-Do not combine sentences or return a paragraph.
+Each `example` must be one complete original sentence from the transcript containing that exact word or
+highlight. Do not rewrite examples and do not return multiple sentences or a paragraph.
 
 For every word, provide its American English pronunciation in KK phonetic symbols enclosed in slashes.
 Every `meaningZh` MUST use Taiwan Traditional Chinese only. Never use Simplified Chinese characters or
@@ -490,23 +486,21 @@ Mainland Chinese wording in any Chinese field. Do not invent facts, wording, wor
 Transcript:
 {transcript}
 """
-    return client.generate_json(prompt=prompt, schema=schema["schema"])
+    return client.generate_json(
+        prompt=prompt, schema=schema["schema"], operation_name=f"{study_level} study set"
+    )
 
 
 def analyze(client, episode: dict, transcript: str) -> dict:
-    with diagnostic_stage("summary"):
-        notes = summarize(client, episode, transcript)
-    with diagnostic_stage("study_practical"):
-        practical = analyze_study_level(client, transcript, "practical")
-    with diagnostic_stage("study_advanced"):
-        advanced = analyze_study_level(client, transcript, "advanced")
+    notes = summarize(client, episode, transcript)
+    practical = analyze_study_level(client, transcript, "practical")
+    advanced = analyze_study_level(client, transcript, "advanced")
     excluded_words = [
         item["word"]
         for study_set in (practical, advanced)
         for item in study_set["vocabulary"]
     ]
-    with diagnostic_stage("study_topic"):
-        topic = analyze_study_level(client, transcript, "topic", excluded_words)
+    topic = analyze_study_level(client, transcript, "topic", excluded_words)
     notes["studySets"] = {"practical": practical, "advanced": advanced, "topic": topic}
     return notes
 
@@ -578,6 +572,7 @@ Input items:
             prompt=prompt,
             schema=schema["schema"],
             model=os.getenv("WORD_FORM_MODEL", DEFAULT_GEMINI_WORD_FORM_MODEL),
+            operation_name=f"vocabulary normalization ({count} words)",
         )
         if "items" in payload:
             decisions = payload["items"]
@@ -596,10 +591,10 @@ Input items:
                 raise ValueError(f"Gemini returned an empty vocabulary decision for ID {index}")
             normalized.append({"word": candidate, "kkPhonetic": candidate_phonetic})
         return normalized
-    except GeminiAttemptsExhausted:
+    except GeminiRequestError:
         raise
     except Exception as error:
-        log_event("word_form_validation_warning", **error_details(error))
+        print(f"Batch word-form check failed; keeping all original forms: {error}")
         return [
             {"word": item["word"], "kkPhonetic": item["kkPhonetic"]}
             for item in items
@@ -702,15 +697,8 @@ def main() -> int:
         load_dotenv(ROOT / ".env")
     except ImportError:
         pass
-    _SECRET_VALUES.update(os.environ[key] for key in ("GEMINI_FREE_API_KEY", "GEMINI_PAID_API_KEY")
-                          if os.getenv(key))
-    log_event("run_start", python=sys.version.split()[0],
-              run_id=os.getenv("GITHUB_RUN_ID"), run_attempt=os.getenv("GITHUB_RUN_ATTEMPT"),
-              event_name=os.getenv("GITHUB_EVENT_NAME"), schedule=os.getenv("PODCAST_SCHEDULE"),
-              sha=os.getenv("GITHUB_SHA"), dry_run=args.dry_run, episode_offset=args.episode_offset)
     feed_url = os.getenv("PODCAST_FEED_URL", DEFAULT_FEED_URL)
-    with diagnostic_stage("fetch_feed"):
-        feed = parse_feed(fetch(feed_url) or b"")
+    feed = parse_feed(run_logged("Fetch podcast RSS feed", fetch, feed_url) or b"")
     if not feed:
         raise RuntimeError("The podcast feed did not contain playable episodes")
 
@@ -727,48 +715,37 @@ def main() -> int:
             None,
         )
     if episode is None:
-        log_event("run_skipped", reason=f"No eligible episode in the first {BACKFILL_WINDOW} RSS entries")
+        log(f"No eligible episode in the first {BACKFILL_WINDOW} RSS entries.")
         return 0
-    log_event("episode_selected", episode_id=episode["id"], title=episode["title"])
+    log(f"New episode: {episode['title']} ({episode['id']})")
     if args.dry_run:
         return 0
     if not os.getenv("GEMINI_FREE_API_KEY"):
         raise RuntimeError("GEMINI_FREE_API_KEY is required")
 
-    with diagnostic_stage("spotify_lookup"):
-        episode["spotifyUrl"] = find_spotify_episode_url(episode)
+    episode["spotifyUrl"] = run_logged("Spotify episode lookup", find_spotify_episode_url, episode)
     client = GeminiClient(
         os.environ["GEMINI_FREE_API_KEY"],
         os.getenv("GEMINI_PAID_API_KEY"),
     )
     with tempfile.TemporaryDirectory(prefix="english-podcast-") as temp_dir:
         audio_path = Path(temp_dir) / "episode.mp3"
-        with diagnostic_stage("audio_download"):
-            fetch(episode["audioUrl"], audio_path)
-            log_event("audio_downloaded", bytes=audio_path.stat().st_size)
-        with diagnostic_stage("transcription"):
-            transcript = transcribe(client, audio_path)
-        with diagnostic_stage("remove_advertising"):
-            transcript = remove_advertising(client, episode, transcript)
+        run_logged("Download episode audio", fetch, episode["audioUrl"], audio_path)
+        log(f"Audio downloaded; bytes={audio_path.stat().st_size}")
+        transcript = transcribe(client, audio_path)
+        transcript = remove_advertising(client, episode, transcript)
         notes = analyze(client, episode, transcript)
-        with diagnostic_stage("prepare_vocabulary"):
-            notes = prepare_vocabulary(client, notes)
-        with diagnostic_stage("validate_notes"):
-            notes = filter_topic_duplicates(notes)
-            validate_notes(notes)
-    with diagnostic_stage("save_episode"):
-        save_episode(episode, notes, index)
-    log_event("run_success", episode_id=episode["id"])
+        notes = prepare_vocabulary(client, notes)
+        notes = filter_topic_duplicates(notes)
+        run_logged("Validate learning notes", validate_notes, notes)
+    run_logged("Save episode files", save_episode, episode, notes, index)
+    log(f"Published learning notes for {episode['id']}")
     return 0
 
 
 if __name__ == "__main__":
     try:
-        raise SystemExit(main())
+        raise SystemExit(run_logged("Podcast update", main))
     except Exception as error:
-        # Preserve the exception chain and source locations without an unsanitized
-        # traceback potentially leaking a key embedded in a provider error.
-        import traceback
-        log_event("run_failed", **error_details(error))
-        print(redact("".join(traceback.format_exception(error))), file=sys.stderr, flush=True)
-        raise SystemExit(1)
+        print(f"ERROR: {error}", file=sys.stderr)
+        raise

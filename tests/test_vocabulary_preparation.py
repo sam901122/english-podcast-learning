@@ -164,8 +164,8 @@ class MainTests(unittest.TestCase):
     @patch("scripts.update_podcast.load_index")
     @patch("scripts.update_podcast.fetch")
     @patch("scripts.update_podcast.parse_feed")
-    @patch("scripts.update_podcast.log_event")
-    def test_selects_one_episode_in_feed_order(self, log_event, parse_feed, fetch, load_index, skipped_file):
+    @patch("scripts.update_podcast.log")
+    def test_selects_one_episode_in_feed_order(self, log, parse_feed, fetch, load_index, skipped_file):
         from scripts.update_podcast import main
 
         fetch.return_value = b"feed"
@@ -185,18 +185,15 @@ class MainTests(unittest.TestCase):
                 args = ["update_podcast.py", "--dry-run"]
                 if offset is not None:
                     args.extend(["--episode-offset", str(offset)])
-                log_event.reset_mock()
+                log.reset_mock()
 
                 with patch("sys.argv", args):
                     self.assertEqual(main(), 0)
 
-                selected_events = [
-                    event.kwargs for event in log_event.call_args_list if event.args == ("episode_selected",)
+                selected_messages = [
+                    call.args[0] for call in log.call_args_list if call.args[0].startswith("New episode:")
                 ]
-                self.assertEqual(
-                    selected_events,
-                    [{"episode_id": f"episode-{selected}", "title": f"Episode {selected}"}],
-                )
+                self.assertEqual(selected_messages, [f"New episode: Episode {selected} (episode-{selected})"])
 
 
 class VocabularyPreparationTests(unittest.TestCase):

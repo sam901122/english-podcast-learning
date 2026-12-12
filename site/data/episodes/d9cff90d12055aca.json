@@ -1,0 +1,349 @@
+{
+  "id": "d9cff90d12055aca",
+  "title": "Is AI threatening online encryption?",
+  "description": "<p>Big tech companies have called for stronger standards of encryption - the technology used to keep online data like WhatsApp conversations and bank transfers safe and private. Apple, Anthropic, Microsoft and Open AI were among those responding to a warning from the US National Security Agency that a major breakthrough in artificial intelligence could bring us closer to finding weaknesses in the technology that protects much of our digital lives.</p><p>How serious is this danger and what should we be doing to protect ourselves? We explain everything you need to know about this week’s latest AI developments.</p><p>Instagram: @bbcwhatintheworld\nEmail: <a href=\"mailto:whatintheworld@bbc.co.uk\">whatintheworld@bbc.co.uk</a>\nWhatsApp: +44 330 12 33 22 6\nPresenter: Hannah Gelbart\nProducers: William Lee Adams and Adam Chowdhury\nEditor: Verity Wilde</p>",
+  "publishedAt": "2026-12-04T14:30:00+00:00",
+  "bbcUrl": "http://www.bbc.co.uk/programmes/w3ct8q6m",
+  "summaryZh": "本集 BBC 節目《What in the World》探討人工智慧 AI 突破是否會對網路加密技術構成威脅。科技巨頭與美國國家安全局 NSA 警告，雖然 Anthropic 等公司發現理論上的加密缺陷，但實際上發動攻擊需要巨大算力，目前尚無立即風險。雖然量子電腦引發 Q-Day 隱憂，但科技公司已在推行後量子加密 PQC 技術。專家表示一般民眾現階段無須擔心訊息洩漏，應著重於防範網路釣魚等基礎安全管理。",
+  "summaryEn": "This episode of What in the World examines whether artificial intelligence poses a threat to online encryption protecting everyday data like messaging and banking. Major tech companies and the US National Security Agency issued warnings after Anthropic's AI identified theoretical encryption flaws. However, experts reassure that exploiting these vulnerabilities is currently impractical as it would require astronomical computing power. While future quantum computing risks (Q-Day) remain a consideration, post-quantum cryptography is already being deployed, meaning users should focus on basic security hygiene like avoiding phishing attacks rather than immediate encryption breaches.",
+  "studySets": {
+    "practical": {
+      "vocabulary": [
+        {
+          "word": "secure",
+          "kkPhonetic": "/sɪˈkjʊr/",
+          "partOfSpeech": "adj",
+          "level": "B1",
+          "meaningZh": "安全的",
+          "example": "We're talking about encryption, and that's the system that keeps your bank details safe, your WhatsApp messages private, and your personal information secure online.",
+          "highlight": "secure"
+        },
+        {
+          "word": "secret",
+          "kkPhonetic": "/ˈsikrɪt/",
+          "partOfSpeech": "adj",
+          "level": "A2",
+          "meaningZh": "祕密的",
+          "example": "Well, imagine you want to send me a secret message, but instead of writing it in a language that I understand, like English, you scramble it into a code that nobody else knows, and you give me the key so that only I can read it.",
+          "highlight": "secret"
+        },
+        {
+          "word": "access",
+          "kkPhonetic": "/ˈæksɛs/",
+          "partOfSpeech": "verb",
+          "level": "B1",
+          "meaningZh": "存取",
+          "example": "Essentially, it uses advanced math to scramble your data so that only somebody with the key can access it and read it.",
+          "highlight": "access"
+        },
+        {
+          "word": "latest",
+          "kkPhonetic": "/ˈletɪst/",
+          "partOfSpeech": "adj",
+          "level": "A2",
+          "meaningZh": "最新的",
+          "example": "On Monday, Anthropic, which is one of these major AI companies, it said that one of its latest models had identified possible flaws in some of the world's most sophisticated encryption tech.",
+          "highlight": "latest"
+        },
+        {
+          "word": "differently",
+          "kkPhonetic": "/ˈdɪfrəntlɪ/",
+          "partOfSpeech": "adv",
+          "level": "A2",
+          "meaningZh": "不同地",
+          "example": "Quantum computers work a bit differently from the ones that we use every day, and to put it simply, they're more powerful and they have much quicker processing power.",
+          "highlight": "differently"
+        },
+        {
+          "word": "regular",
+          "kkPhonetic": "/ˈrɛɡjəlɚ/",
+          "partOfSpeech": "adj",
+          "level": "A2",
+          "meaningZh": "一般的",
+          "example": "So they can tackle super complex problems that would take regular computers years to crack, including, potentially one day, cracking the codes that underpin encryption.",
+          "highlight": "regular"
+        },
+        {
+          "word": "affect",
+          "kkPhonetic": "/əˈfɛkt/",
+          "partOfSpeech": "verb",
+          "level": "B1",
+          "meaningZh": "影響",
+          "example": "This is a theoretical attack, it's very interesting from a mathematical point of view, but it doesn't affect our current deployed cryptography standards.",
+          "highlight": "affect"
+        },
+        {
+          "word": "protect",
+          "kkPhonetic": "/prəˈtɛkt/",
+          "partOfSpeech": "verb",
+          "level": "A2",
+          "meaningZh": "保護",
+          "example": "Upgrading encryption can only really be done by the organizations that build and run those systems, but there are some basic things that we can do to protect ourselves against more immediate cyber threats.",
+          "highlight": "protect"
+        },
+        {
+          "word": "episode",
+          "kkPhonetic": "/ˈɛpəˌsod/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "集數",
+          "example": "And before we go, we've done a few other episodes on data and software hacks, like why big companies and smart tech, fridges, freezers, why do they just keep getting hacked?",
+          "highlight": "episodes"
+        },
+        {
+          "word": "equipment",
+          "kkPhonetic": "/ɪˈkwɪpmənt/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "設備",
+          "example": "Fatima said, \"We should consider whether household equipment needs to be digitally controlled.\"",
+          "highlight": "equipment"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "break down",
+          "highlight": "break down",
+          "meaningZh": "剖析；分析",
+          "example": "I'm Hannah, and on this episode of What in the World from the BBC World Service, we're going to break down encryption and what these developments could mean for you."
+        },
+        {
+          "phrase": "put it simply",
+          "highlight": "put it simply",
+          "meaningZh": "簡單來說",
+          "example": "Quantum computers work a bit differently from the ones that we use every day, and to put it simply, they're more powerful and they have much quicker processing power."
+        },
+        {
+          "phrase": "hold on to",
+          "highlight": "holding on to",
+          "meaningZh": "保留；抓住",
+          "example": "It's called harvest now, decrypt later, and they're holding on to it for the moment when they are able to decrypt it."
+        },
+        {
+          "phrase": "speed up",
+          "highlight": "speed that process up",
+          "meaningZh": "加速",
+          "example": "Now, following the latest warnings, government and tech companies are urging organizations to speed that process up."
+        },
+        {
+          "phrase": "give away",
+          "highlight": "give away",
+          "meaningZh": "洩漏",
+          "example": "You know, and and you you give away your password."
+        }
+      ]
+    },
+    "advanced": {
+      "vocabulary": [
+        {
+          "word": "stark",
+          "kkPhonetic": "/stɑrk/",
+          "partOfSpeech": "adjective",
+          "level": "C1",
+          "meaningZh": "嚴峻的；明顯的",
+          "example": "This week, some of the world's most powerful tech companies sent out a stark warning.",
+          "highlight": "stark"
+        },
+        {
+          "word": "sophisticated",
+          "kkPhonetic": "/səˈfɪstəˌketɪd/",
+          "partOfSpeech": "adjective",
+          "level": "B2",
+          "meaningZh": "精密的；先進的",
+          "example": "On Monday, Anthropic, which is one of these major AI companies, it said that one of its latest models had identified possible flaws in some of the world's most sophisticated encryption tech.",
+          "highlight": "sophisticated"
+        },
+        {
+          "word": "undisclosed",
+          "kkPhonetic": "/ˌʌndɪsˈklozd/",
+          "partOfSpeech": "adjective",
+          "level": "C1",
+          "meaningZh": "未公開的；保密的",
+          "example": "The US National Security Agency, as I mentioned earlier, it's also referred to recent undisclosed discoveries by leading AI companies, and it warns that advances in AI could pose a significant threat to encryption.",
+          "highlight": "undisclosed"
+        },
+        {
+          "word": "underpin",
+          "kkPhonetic": "/ˌʌndɚˈpɪn/",
+          "partOfSpeech": "verb",
+          "level": "C1",
+          "meaningZh": "構成……的基礎；支撐",
+          "example": "So they can tackle super complex problems that would take regular computers years to crack, including, potentially one day, cracking the codes that underpin encryption.",
+          "highlight": "underpin"
+        },
+        {
+          "word": "cryptography",
+          "kkPhonetic": "/krɪpˈtɑɡrəfi/",
+          "partOfSpeech": "noun",
+          "level": "C2",
+          "meaningZh": "密碼學；加密技術",
+          "example": "And cracking cryptography, that's the practice of scrambling information into secret codes, it could still be a long way off.",
+          "highlight": "cryptography"
+        },
+        {
+          "word": "theoretical",
+          "kkPhonetic": "/ˌθiəˈrɛtɪkəl/",
+          "partOfSpeech": "adjective",
+          "level": "B2",
+          "meaningZh": "理論上的；假設的",
+          "example": "This is a theoretical attack, it's very interesting from a mathematical point of view, but it doesn't affect our current deployed cryptography standards.",
+          "highlight": "theoretical"
+        },
+        {
+          "word": "deployed",
+          "kkPhonetic": "/dɪˈplɔɪd/",
+          "partOfSpeech": "adjective",
+          "level": "C1",
+          "meaningZh": "已部署的；已活用的",
+          "example": "This is a theoretical attack, it's very interesting from a mathematical point of view, but it doesn't affect our current deployed cryptography standards.",
+          "highlight": "deployed"
+        },
+        {
+          "word": "galactic",
+          "kkPhonetic": "/ɡəˈlæktɪk/",
+          "partOfSpeech": "adjective",
+          "level": "C2",
+          "meaningZh": "極大的；銀河系的",
+          "example": "And the reason why is to actually apply the attack against our real-world cryptography would require a computer that's literally of galactic size.",
+          "highlight": "galactic"
+        },
+        {
+          "word": "withstand",
+          "kkPhonetic": "/wɪðˈstænd/",
+          "partOfSpeech": "verb",
+          "level": "C1",
+          "meaningZh": "抵擋；承受",
+          "example": "They've been developing new types of encryption that could withstand attacks from quantum computers, and this is called post-quantum cryptography, or PQC for short.",
+          "highlight": "withstand"
+        },
+        {
+          "word": "implement",
+          "kkPhonetic": "/ˈɪmpləˌmɛnt/",
+          "partOfSpeech": "verb",
+          "level": "B2",
+          "meaningZh": "實施；貫徹",
+          "example": "It just needs to be implemented across absolutely everything.",
+          "highlight": "implemented"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "tipping point",
+          "highlight": "tipping point",
+          "meaningZh": "轉折點；臨界點",
+          "example": "We're at the tipping point."
+        },
+        {
+          "phrase": "put in danger",
+          "highlight": "put in danger",
+          "meaningZh": "使……處於危險之中",
+          "example": "They might have found a way to potentially put in danger the encryption that we use today."
+        },
+        {
+          "phrase": "run away from",
+          "highlight": "run away from",
+          "meaningZh": "失控；脫離掌控",
+          "example": "AI is truly starting to run away from us."
+        },
+        {
+          "phrase": "break down",
+          "highlight": "break down",
+          "meaningZh": "剖析；詳細解釋",
+          "example": "I'm Hannah, and on this episode of What in the World from the BBC World Service, we're going to break down encryption and what these developments could mean for you."
+        },
+        {
+          "phrase": "a long way off",
+          "highlight": "a long way off",
+          "meaningZh": "遙遙無期；還有一段時間",
+          "example": "And cracking cryptography, that's the practice of scrambling information into secret codes, it could still be a long way off."
+        }
+      ]
+    },
+    "topic": {
+      "vocabulary": [
+        {
+          "word": "encryption",
+          "kkPhonetic": "/ɪnˈkrɪpʃən/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "加密",
+          "example": "We're talking about encryption, and that's the system that keeps your bank details safe, your WhatsApp messages private, and your personal information secure online.",
+          "highlight": "encryption"
+        },
+        {
+          "word": "cybersecurity",
+          "kkPhonetic": "/ˈsaɪbɚsɪˌkjʊrətɪ/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "網路安全",
+          "example": "If this was true, this would potentially be the largest cybersecurity incident in history.",
+          "highlight": "cybersecurity"
+        },
+        {
+          "word": "scramble",
+          "kkPhonetic": "/ˈskræmbəl/",
+          "partOfSpeech": "verb",
+          "level": "B2",
+          "meaningZh": "混淆；打亂（數據）",
+          "example": "Essentially, it uses advanced math to scramble your data so that only somebody with the key can access it and read it.",
+          "highlight": "scramble"
+        },
+        {
+          "word": "quantum",
+          "kkPhonetic": "/ˈkwɑntəm/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "量子",
+          "example": "Well, we've known for a long time that a powerful quantum computer could break some of the encryption systems that we rely on.",
+          "highlight": "quantum"
+        },
+        {
+          "word": "flaw",
+          "kkPhonetic": "/flɔ/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "缺陷；漏洞",
+          "example": "On Monday, Anthropic, which is one of these major AI companies, it said that one of its latest models had identified possible flaws in some of the world's most sophisticated encryption tech.",
+          "highlight": "flaws"
+        },
+        {
+          "word": "decrypt",
+          "kkPhonetic": "/diˈkrɪpt/",
+          "partOfSpeech": "verb",
+          "level": "C1",
+          "meaningZh": "解密",
+          "example": "It's called harvest now, decrypt later, and they're holding on to it for the moment when they are able to decrypt it.",
+          "highlight": "decrypt"
+        },
+        {
+          "word": "US",
+          "kkPhonetic": "/ˌjuˈɛs/",
+          "partOfSpeech": "noun",
+          "level": "A1",
+          "meaningZh": "美國；節目中提及美國國家安全局發出警告，指出人工智慧突破可能帶來安全風險。",
+          "example": "Anthropic, Microsoft, and OpenAI were among those responding to a warning from the US National Security Agency that a major breakthrough in AI could bring us closer to finding weaknesses in a really important piece of technology that protects so much of our digital lives.",
+          "highlight": "US"
+        },
+        {
+          "word": "Michigan",
+          "kkPhonetic": "/ˈmɪʃɪɡən/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "密西根州（美國州名）；節目中引述並審閱相關 AI 發現的專家任教於密西根大學。",
+          "example": "Here's Chris Peikert, he's a professor at the University of Michigan, and he's among the experts who saw and reviewed Anthropic's findings.",
+          "highlight": "Michigan"
+        },
+        {
+          "word": "UK",
+          "kkPhonetic": "/ˌjuˈke/",
+          "partOfSpeech": "noun",
+          "level": "A1",
+          "meaningZh": "英國；節目開頭說明本廣播於英國境外播放時包含廣告贊助。",
+          "example": "This BBC podcast is supported by ads outside the UK.",
+          "highlight": "UK"
+        }
+      ]
+    }
+  },
+  "spotifyUrl": "https://open.spotify.com/episode/2Jn6lOUxyHtNA7jCxfEWkA"
+}
