@@ -1,0 +1,339 @@
+{
+  "id": "977af766e46cafcc",
+  "title": "What the infinite scroll is doing to our brains",
+  "description": "<p>We've all been there. One last scroll before bed won’t hurt, will it!!!!! Will it??? Hey, maybe you found this episode in a doom scroll. \n \nThis year,  Meta, which owns Facebook, Instagram and Whatsapp has paid billions of dollars to settle claims it knowingly designed platforms to be addictive to young people. </p><p>So what makes them so addictive? And what’s happening to our brains when we scroll? We’re joined by Dr Kaitlyn Regehr, to find out. She also gives us tips on how we can put.the.phone.down. </p><p>Instagram: @bbcwhatintheworld\nEmail: <a href=\"mailto:whatintheworld@bbc.co.uk\">whatintheworld@bbc.co.uk</a>\nWhatsApp: +44 330 12 33 22 6\nPresenter: Hannah Gelbart\nProducers: Mollie Perella, Benita Barden, Adam Chowdhury \nEditor: Verity Wilde</p>",
+  "publishedAt": "2026-12-25T14:30:00+00:00",
+  "bbcUrl": "http://www.bbc.co.uk/programmes/w3ct8q6q",
+  "summaryZh": "本集 BBC 節目《What in the World》探討社群媒體的「無限滾動」功能如何影響我們的大腦與心理健康。節目邀請倫敦大學學院數位研究教授 Caitlyn Ringrose 博士，探討近期針對社群平台的訴訟、演算法同溫層效應，以及滑手機對睡眠與焦慮的影響，並提供訓練演算法和清理應用程式等改善數位飲食的建議。",
+  "summaryEn": "This episode of What in the World explores how the infinite scroll feature on social media platforms affects our brains and mental health. Host Hannah Gelbart speaks with Dr. Caitlyn Ringrose, a professor of digital studies at University College London, about recent lawsuits against social media companies, algorithmic echo chambers, and the impact of scrolling on sleep and anxiety. Dr. Ringrose also shares practical advice on how users can manage their digital diet by actively training algorithms and deep-cleaning their apps.",
+  "studySets": {
+    "practical": {
+      "vocabulary": [
+        {
+          "word": "addictive",
+          "kkPhonetic": "/əˈdɪktɪv/",
+          "partOfSpeech": "adj.",
+          "level": "B1",
+          "meaningZh": "上癮的",
+          "example": "So, why is it so addictive, and what is all this scrolling doing to our brains?",
+          "highlight": "addictive"
+        },
+        {
+          "word": "claim",
+          "kkPhonetic": "/klem/",
+          "partOfSpeech": "n.",
+          "level": "B1",
+          "meaningZh": "指控；主張",
+          "example": "And we're talking about this today because some of your favorite social media apps have settled lawsuits for billions of dollars this year over claims that they made their platforms deliberately addictive.",
+          "highlight": "claims"
+        },
+        {
+          "word": "sofa",
+          "kkPhonetic": "/ˈsofə/",
+          "partOfSpeech": "n.",
+          "level": "A2",
+          "meaningZh": "沙發",
+          "example": "So, that means that you are consuming entirely different content than the person sitting next to you on the bus or even your own sofa in your own home, and that is because these are hyper, hyper-personalized.",
+          "highlight": "sofa"
+        },
+        {
+          "word": "conversation",
+          "kkPhonetic": "/ˌkɑnvɚˈseʃən/",
+          "partOfSpeech": "n.",
+          "level": "A2",
+          "meaningZh": "對話；交談",
+          "example": "It's a shared experience, and you had a conversation about it.",
+          "highlight": "conversation"
+        },
+        {
+          "word": "bedroom",
+          "kkPhonetic": "/ˈbɛdrum/",
+          "partOfSpeech": "n.",
+          "level": "A2",
+          "meaningZh": "臥室",
+          "example": "So, we know that when you have a phone in your bedroom, it often negatively impacts sleep.",
+          "highlight": "bedroom"
+        },
+        {
+          "word": "routine",
+          "kkPhonetic": "/ruˈtin/",
+          "partOfSpeech": "n.",
+          "level": "B1",
+          "meaningZh": "日常慣例；常規",
+          "example": "If I wake up in the morning, I notice a drastic change in doomscrolling the very first thing I wake up and versus living a more intentional morning routine.",
+          "highlight": "routine"
+        },
+        {
+          "word": "productive",
+          "kkPhonetic": "/prəˈdʌktɪv/",
+          "partOfSpeech": "adj.",
+          "level": "B1",
+          "meaningZh": "富有成效的",
+          "example": "And if I doomscroll within the first 10 minutes of waking up, I am not productive.",
+          "highlight": "productive"
+        },
+        {
+          "word": "attention",
+          "kkPhonetic": "/əˈtɛnʃən/",
+          "partOfSpeech": "n.",
+          "level": "A2",
+          "meaningZh": "注意力",
+          "example": "Do not linger on it, do not give it your attention, move past.",
+          "highlight": "attention"
+        },
+        {
+          "word": "device",
+          "kkPhonetic": "/dɪˈvaɪs/",
+          "partOfSpeech": "n.",
+          "level": "B1",
+          "meaningZh": "裝置；設備",
+          "example": "And if you deep clean your device, then you start to make it work for you instead of you working for Big Tech.",
+          "highlight": "device"
+        },
+        {
+          "word": "habit",
+          "kkPhonetic": "/ˈhæbɪt/",
+          "partOfSpeech": "n.",
+          "level": "A2",
+          "meaningZh": "習慣",
+          "example": "Sharing your habits.",
+          "highlight": "habits"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "wake up",
+          "highlight": "wake up",
+          "meaningZh": "醒來",
+          "example": "You might do it as soon as you wake up, on your way to work or uni, late at night in bed or even on the toilet."
+        },
+        {
+          "phrase": "at the moment",
+          "highlight": "at the moment",
+          "meaningZh": "目前；此刻",
+          "example": "Okay, so let's talk about the trials that are happening at the moment in the United States."
+        },
+        {
+          "phrase": "set the tone for",
+          "highlight": "sets the tone for",
+          "meaningZh": "為……定下基調",
+          "example": "It sets the tone for my entire day."
+        },
+        {
+          "phrase": "cut back on",
+          "highlight": "cut back on",
+          "meaningZh": "減少",
+          "example": "What can we do ourselves to try and cut back on scrolling on all of these types of platforms?"
+        },
+        {
+          "phrase": "instead of",
+          "highlight": "instead of",
+          "meaningZh": "而不是",
+          "example": "And if you deep clean your device, then you start to make it work for you instead of you working for Big Tech."
+        }
+      ]
+    },
+    "advanced": {
+      "vocabulary": [
+        {
+          "word": "culpable",
+          "kkPhonetic": "/ˈkʌlpəbəl/",
+          "partOfSpeech": "adjective",
+          "level": "C2",
+          "meaningZh": "應受譴責的；有過失的",
+          "example": "And that means that they haven't been culpable for the content that is placed on our feeds, for the most part.",
+          "highlight": "culpable"
+        },
+        {
+          "word": "algorithmic",
+          "kkPhonetic": "/ˌælɡəˈrɪðmɪk/",
+          "partOfSpeech": "adjective",
+          "level": "C1",
+          "meaningZh": "演算法的",
+          "example": "If you are someone who is consuming huge amounts of social media and you're not taking a very active approach to that consumption, what can happen is that you end up going into what we call a U-loop, okay, which is an algorithmic loop of very hyper-siloed content, which then can start to push us into echo chambers.",
+          "highlight": "algorithmic"
+        },
+        {
+          "word": "polarizing",
+          "kkPhonetic": "/ˈpoʊləˌraɪzɪŋ/",
+          "partOfSpeech": "adjective",
+          "level": "C1",
+          "meaningZh": "極化的；引發對立的",
+          "example": "And echo chambers, you've probably heard this term, they can be quite extreme, they can be very negative, but they also can just be very polarizing.",
+          "highlight": "polarizing"
+        },
+        {
+          "word": "shoulder",
+          "kkPhonetic": "/ˈʃoʊldɚ/",
+          "partOfSpeech": "verb",
+          "level": "C1",
+          "meaningZh": "承擔；肩負",
+          "example": "This is actually a problem which we all share as a society, and we should shoulder it together.",
+          "highlight": "shoulder"
+        },
+        {
+          "word": "susceptible",
+          "kkPhonetic": "/səˈsɛptəbəl/",
+          "partOfSpeech": "adjective",
+          "level": "C1",
+          "meaningZh": "易受影響的；易受傷害的",
+          "example": "We know that those who are more susceptible to feeling blue are often more susceptible to consuming content that makes them feel more blue, and that often can make them feel worse.",
+          "highlight": "susceptible"
+        },
+        {
+          "word": "aggravate",
+          "kkPhonetic": "/ˈæɡrəˌveɪt/",
+          "partOfSpeech": "verb",
+          "level": "C1",
+          "meaningZh": "加重；惡化",
+          "example": "It's it's not as if social media causes poor mental health in young people, but rather the natural state of being young, that is to say, prone to social anxiety, prone to feeling blue, is often aggravated by social media.",
+          "highlight": "aggravated"
+        },
+        {
+          "word": "symptom",
+          "kkPhonetic": "/ˈsɪmptəm/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "症狀；徵兆",
+          "example": "I don't face any physical symptoms from scrolling before bedtime, but definitely, there's psychological, like you can see something that triggers you or something that like makes you feel less or that you're not accomplishing enough.",
+          "highlight": "symptoms"
+        },
+        {
+          "word": "drastic",
+          "kkPhonetic": "/ˈdræstɪk/",
+          "partOfSpeech": "adjective",
+          "level": "B2",
+          "meaningZh": "劇烈的；極端的",
+          "example": "If I wake up in the morning, I notice a drastic change in doomscrolling the very first thing I wake up and versus living a more intentional morning routine.",
+          "highlight": "drastic"
+        },
+        {
+          "word": "doomscroll",
+          "kkPhonetic": "/ˈduːmˌskroʊl/",
+          "partOfSpeech": "verb",
+          "level": "C1",
+          "meaningZh": "（在網路上）持續瀏覽負面新聞",
+          "example": "And if I doomscroll within the first 10 minutes of waking up, I am not productive.",
+          "highlight": "doomscroll"
+        },
+        {
+          "word": "berate",
+          "kkPhonetic": "/bɪˈreɪt/",
+          "partOfSpeech": "verb",
+          "level": "C2",
+          "meaningZh": "嚴厲指責；痛罵",
+          "example": "And then maybe berating myself if I'm not achieving those goals, and then feeling a bit worse about myself.",
+          "highlight": "berating"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "get to the root of",
+          "highlight": "get to the root of",
+          "meaningZh": "深入探究……的根源",
+          "example": "We're actually starting to get to the root of this problem, which is an infinite scroll function that can hook us in."
+        },
+        {
+          "phrase": "crack open",
+          "highlight": "cracking open",
+          "meaningZh": "打破；破除",
+          "example": "And what we want to be doing more and more is cracking open those information silos and starting to talk about this, and and acknowledging that this is not your individualistic problem."
+        },
+        {
+          "phrase": "set the tone for",
+          "highlight": "sets the tone for",
+          "meaningZh": "為……奠定基調",
+          "example": "It sets the tone for my entire day."
+        },
+        {
+          "phrase": "cut back on",
+          "highlight": "cut back on",
+          "meaningZh": "減少；縮減",
+          "example": "What can we do ourselves to try and cut back on scrolling on all of these types of platforms?"
+        },
+        {
+          "phrase": "eye-opener",
+          "highlight": "eye-opener",
+          "meaningZh": "令人大開眼界的事物",
+          "example": "That is really helpful and a little bit of an eye-opener."
+        }
+      ]
+    },
+    "topic": {
+      "vocabulary": [
+        {
+          "word": "infinite scroll",
+          "kkPhonetic": "/ˈɪnfənɪt skroʊl/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "無限滾動功能（社群平台讓使用者能持續滑動瀏覽內容的介面設計）",
+          "example": "We're actually starting to get to the root of this problem, which is an infinite scroll function that can hook us in.",
+          "highlight": "infinite scroll"
+        },
+        {
+          "word": "digital diet",
+          "kkPhonetic": "/ˈdɪdʒɪtl ˈdaɪət/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "數位飲食（個人消費數位內容與使用社群媒體的習慣總和）",
+          "example": "So, while we wait for greater regulation, one thing I recommend is that we actually think about what our digital diet looks like.",
+          "highlight": "digital diet"
+        },
+        {
+          "word": "silo",
+          "kkPhonetic": "/ˈsaɪloʊ/",
+          "partOfSpeech": "noun",
+          "level": "C1",
+          "meaningZh": "資訊同溫層（社群平台上封閉且內容高度重複的個人化資訊圈）",
+          "example": "And what we want to be doing more and more is cracking open those information silos and starting to talk about this, and and acknowledging that this is not your individualistic problem.",
+          "highlight": "silos"
+        },
+        {
+          "word": "self-curate",
+          "kkPhonetic": "/ˌsɛlfkjʊˈreɪt/",
+          "partOfSpeech": "verb",
+          "level": "C1",
+          "meaningZh": "自主篩選（主動選擇與管理自己想要接收的社群媒體內容）",
+          "example": "And if you self-curate, then you are taking a much more intentional and active approach.",
+          "highlight": "self-curate"
+        },
+        {
+          "word": "unfollow",
+          "kkPhonetic": "/ʌnˈfɑːloʊ/",
+          "partOfSpeech": "verb",
+          "level": "B1",
+          "meaningZh": "取消關注（在社群平台上停止追蹤某帳號以清理內容）",
+          "example": "And then also within that deep clean, go into individual applications that you are keeping and actively unfollow.",
+          "highlight": "unfollow"
+        },
+        {
+          "word": "United States",
+          "kkPhonetic": "/juːˈnaɪtɪd steɪts/",
+          "partOfSpeech": "noun",
+          "level": "A1",
+          "meaningZh": "美國（本集提到針對社群平台故意設計成癮機制的法律訴訟正在該國進行）",
+          "example": "So, let's talk about the trials that are happening at the moment in the United States.",
+          "highlight": "United States"
+        },
+        {
+          "word": "Egypt",
+          "kkPhonetic": "/ˈiːdʒɪpt/",
+          "partOfSpeech": "noun",
+          "level": "A2",
+          "meaningZh": "埃及（本集受訪聽眾 Mariam Soliman 的居住地，她分享了睡前刷手機造成的心理壓力）",
+          "example": "My name is Mariam Soliman, and I'm from Egypt.",
+          "highlight": "Egypt"
+        },
+        {
+          "word": "Canada",
+          "kkPhonetic": "/ˈkænədə/",
+          "partOfSpeech": "noun",
+          "level": "A1",
+          "meaningZh": "加拿大（本集受訪學生 Noriana 的居住地，她分享了起床刷手機對一日生產力的負面影響）",
+          "example": "I'm 25 years old in Canada.",
+          "highlight": "Canada"
+        }
+      ]
+    }
+  }
+}
