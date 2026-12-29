@@ -1,0 +1,349 @@
+{
+  "id": "cbe1661874a9596c",
+  "title": "Why has an uncontacted tribe emerged from the Amazon?",
+  "description": "<p>Men, women and children from the Awá people, an isolated tribe that lives in the Amazon rain forest, have been emerging and asking for food. This particular group of Awá people face ongoing threats to their forest home: illegal logging, poaching and climate change. João Fellet, a reporter with BBC News Brasil, joins us to explain why members of the Awá have been asking for help, how scholars and observers differ on what Brazil’s government should do and the difficult history of Brazil’s “no contact” policy.</p><p>Instagram: @bbcwhatintheworld\nEmail: <a href=\"mailto:whatintheworld@bbc.co.uk\">whatintheworld@bbc.co.uk</a>\nWhatsApp: +44 330 12 33 22 6\nPresenter: Hannah Gelbart\nProducers: William Lee Adams \nEditor: Harriet Oliver</p>",
+  "publishedAt": "2026-12-28T14:30:00+00:00",
+  "bbcUrl": "http://www.bbc.co.uk/programmes/w3ct98ym",
+  "summaryZh": "本集 BBC 節目《What in the World》探討居住於巴西亞馬遜雨林的隱居原住民阿瓦族人為何開始走出森林向外求助。由於非法砍伐、偷獵、極端乾旱及氣候變遷等威脅，導致森林資源匱乏，部分族人於 2023 年 11 月起出現並向外索取食物。節目深入探討了巴西自 1980 年代末實施的「不接觸」政策與歷史教訓、外來接觸對部落文化與健康的潛在危害，以及學者與原住民團體對於政府應主動介入安置族人或全力保護其現有領地的立場分歧。",
+  "summaryEn": "This episode of BBC's What in the World examines why members of the isolated Awá tribe in the Brazilian Amazon have emerged from the rainforest to ask for food. Reporter João Fellet explains that their territory is endangered by extreme drought, illegal logging, poaching, and drug trafficking. The discussion covers the history and challenges of Brazil's 'no-contact' policy, the health and cultural risks of outside contact, and the debate among experts over whether the government should relocate the group or focus on protecting their original land.",
+  "studySets": {
+    "practical": {
+      "vocabulary": [
+        {
+          "word": "outsider",
+          "kkPhonetic": "/ˈaʊtˌsaɪdɚ/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "外人",
+          "example": "Imagine choosing to live cut off from the modern world with no phone, no internet, and no contact with outsiders.",
+          "highlight": "outsiders"
+        },
+        {
+          "word": "shelter",
+          "kkPhonetic": "/ˈʃɛltɚ/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "庇護所",
+          "example": "So, the Awa are an indigenous people who live in the Brazilian Amazon in the northeastern state of Maranhão, and they're hunter-gatherers, so they depend on the forest for pretty much everything, such as food, water, shelter.",
+          "highlight": "shelter"
+        },
+        {
+          "word": "surround",
+          "kkPhonetic": "/səˈraʊnd/",
+          "partOfSpeech": "verb",
+          "level": "B1",
+          "meaningZh": "圍繞",
+          "example": "This specific group we're talking about is small, around 20 people, and they live in a territory called Araribóia, which is this huge patch of rainforest surrounded by heavily deforested land.",
+          "highlight": "surrounded"
+        },
+        {
+          "word": "disease",
+          "kkPhonetic": "/dɪˈziz/",
+          "partOfSpeech": "noun",
+          "level": "A2",
+          "meaningZh": "疾病",
+          "example": "In the past, contact has led to violence and deadly diseases.",
+          "highlight": "diseases"
+        },
+        {
+          "word": "drought",
+          "kkPhonetic": "/draʊt/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "乾旱",
+          "example": "Their territory is facing an extreme drought, and it's also being invaded by loggers, poachers, drug traffickers, and even cattle ranchers over the last decade.",
+          "highlight": "drought"
+        },
+        {
+          "word": "emergency",
+          "kkPhonetic": "/ɪˈmɝdʒənsi/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "緊急事件",
+          "example": "Contact should generally only happen if a group wants it or if there's an emergency.",
+          "highlight": "emergency"
+        },
+        {
+          "word": "respect",
+          "kkPhonetic": "/rɪˈspɛkt/",
+          "partOfSpeech": "verb",
+          "level": "A2",
+          "meaningZh": "尊重",
+          "example": "The idea became if a group wants to remain isolated, the government should respect their choice.",
+          "highlight": "respect"
+        },
+        {
+          "word": "temporary",
+          "kkPhonetic": "/ˈtɛmpəˌrɛri/",
+          "partOfSpeech": "adjective",
+          "level": "B1",
+          "meaningZh": "暫時的",
+          "example": "They might be facing harsh conditions now, but that could be temporary.",
+          "highlight": "temporary"
+        },
+        {
+          "word": "ingredient",
+          "kkPhonetic": "/ɪnˈgridiənt/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "成分",
+          "example": "Don't buy anything with palm oil as an ingredient.",
+          "highlight": "ingredient"
+        },
+        {
+          "word": "transport",
+          "kkPhonetic": "/trænˈspɔrt/",
+          "partOfSpeech": "verb",
+          "level": "B1",
+          "meaningZh": "運送",
+          "example": "After it was built to transport iron ore from a major mine, lots of outsiders also arrived, lots of farmers, there was a lot of deforestation.",
+          "highlight": "transport"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "cut off",
+          "highlight": "cut off",
+          "meaningZh": "與……隔絕",
+          "example": "Imagine choosing to live cut off from the modern world with no phone, no internet, and no contact with outsiders."
+        },
+        {
+          "phrase": "when it comes to",
+          "highlight": "when it comes to",
+          "meaningZh": "提及……時",
+          "example": "Brazil has this very long and problematic history when it comes to isolated indigenous peoples."
+        },
+        {
+          "phrase": "at risk",
+          "highlight": "at risk",
+          "meaningZh": "面臨危險",
+          "example": "On the one hand, contact could expose these people to deadly diseases, but on the other hand, some people argue that leaving them alone in a forest that's being destroyed could also put their lives at risk."
+        },
+        {
+          "phrase": "on the brink of",
+          "highlight": "on the brink of",
+          "meaningZh": "瀕臨……",
+          "example": "They say, hang on, we don't actually know that this group is on the brink of collapse."
+        },
+        {
+          "phrase": "pass down",
+          "highlight": "passed down",
+          "meaningZh": "傳承下來",
+          "example": "It's something that's been passed down through several generations."
+        }
+      ]
+    },
+    "advanced": {
+      "vocabulary": [
+        {
+          "word": "isolated",
+          "kkPhonetic": "/ˈaɪsəˌletɪd/",
+          "partOfSpeech": "adjective",
+          "level": "B2",
+          "meaningZh": "隔絕的；孤立的",
+          "example": "And should isolated people like this be left completely alone?",
+          "highlight": "isolated"
+        },
+        {
+          "word": "unaware",
+          "kkPhonetic": "/ˌʌnəˈwɛr/",
+          "partOfSpeech": "adjective",
+          "level": "B2",
+          "meaningZh": "未察覺的；未意識到的",
+          "example": "It's not that they're living there unaware that they live in Brazil and there's people around.",
+          "highlight": "unaware"
+        },
+        {
+          "word": "edible",
+          "kkPhonetic": "/ˈɛdəbəl/",
+          "partOfSpeech": "adjective",
+          "level": "B2",
+          "meaningZh": "可食用的",
+          "example": "They've been coming back twice a day ever since, and government agents have been giving them mostly fish and edible roots they're familiar with.",
+          "highlight": "edible"
+        },
+        {
+          "word": "precisely",
+          "kkPhonetic": "/prɪˈsaɪsli/",
+          "partOfSpeech": "adverb",
+          "level": "B2",
+          "meaningZh": "精確地；確切地",
+          "example": "It's possible that it has to do with food, precisely the lack of food, and possibly also lack of water.",
+          "highlight": "precisely"
+        },
+        {
+          "word": "devastating",
+          "kkPhonetic": "/ˈdɛvəˌstetɪŋ/",
+          "partOfSpeech": "adjective",
+          "level": "B2",
+          "meaningZh": "毀滅性的；破壞性極大的",
+          "example": "For centuries, the government actually tried to contact many of these groups, and the consequences were devastating, you know, because people died from diseases like flu, which they have very little or no immunity to.",
+          "highlight": "devastating"
+        },
+        {
+          "word": "dilemma",
+          "kkPhonetic": "/dɪˈlɛmə/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "進退兩難；困境",
+          "example": "So the government is facing really a difficult dilemma.",
+          "highlight": "dilemma"
+        },
+        {
+          "word": "eligible",
+          "kkPhonetic": "/ˈɛlɪdʒəbəl/",
+          "partOfSpeech": "adjective",
+          "level": "B2",
+          "meaningZh": "有資格的；符合條件的",
+          "example": "People will establish relations with other communities, they will learn what money is, they will be eligible to government programs, some cash transfers.",
+          "highlight": "eligible"
+        },
+        {
+          "word": "substitute",
+          "kkPhonetic": "/ˈsʌbstəˌtjut/",
+          "partOfSpeech": "verb",
+          "level": "B2",
+          "meaningZh": "替代；替換",
+          "example": "While this could help them in some way, it also often leads them to substitute traditional foods, such as game, such as fruits, natural foods, for industrialized food, full of sugar, full of salt.",
+          "highlight": "substitute"
+        },
+        {
+          "word": "temporary",
+          "kkPhonetic": "/ˈtɛmpəˌrɛri/",
+          "partOfSpeech": "adjective",
+          "level": "B2",
+          "meaningZh": "暫時的；短暫的",
+          "example": "They might be facing harsh conditions now, but that could be temporary.",
+          "highlight": "temporary"
+        },
+        {
+          "word": "extinguish",
+          "kkPhonetic": "/ɪkˈstɪŋɡwɪʃ/",
+          "partOfSpeech": "verb",
+          "level": "C1",
+          "meaningZh": "熄滅；撲滅",
+          "example": "And he said that taking them away from their land would be like extinguishing that fire.",
+          "highlight": "extinguishing"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "have little to do with",
+          "highlight": "want very little to do with",
+          "meaningZh": "與……幾乎沒有關係",
+          "example": "They know the outside world exists, but they want very little to do with it."
+        },
+        {
+          "phrase": "one-off",
+          "highlight": "one-off",
+          "meaningZh": "一次性的",
+          "example": "It wasn't just a one-off encounter."
+        },
+        {
+          "phrase": "in one's best interest",
+          "highlight": "in their best interest",
+          "meaningZh": "符合某人的最大利益",
+          "example": "Is it in their best interest to leave them completely alone unless they initiate contact?"
+        },
+        {
+          "phrase": "on the brink of",
+          "highlight": "on the brink of",
+          "meaningZh": "處於……的邊緣",
+          "example": "They say, hang on, we don't actually know that this group is on the brink of collapse."
+        },
+        {
+          "phrase": "pass down",
+          "highlight": "passed down",
+          "meaningZh": "傳承；代代相傳",
+          "example": "It's something that's been passed down through several generations."
+        }
+      ]
+    },
+    "topic": {
+      "vocabulary": [
+        {
+          "word": "indigenous",
+          "kkPhonetic": "/ɪnˈdɪdʒənəs/",
+          "partOfSpeech": "adj.",
+          "level": "B2",
+          "meaningZh": "原住民的；土著的",
+          "example": "The Awa are an indigenous people who live in the Brazilian Amazon in the northeastern state of Maranhão, and they're hunter-gatherers, so they depend on the forest for pretty much everything, such as food, water, shelter.",
+          "highlight": "indigenous"
+        },
+        {
+          "word": "hunter-gatherer",
+          "kkPhonetic": "/ˈhʌntɚˌɡæðɚɚ/",
+          "partOfSpeech": "n.",
+          "level": "C1",
+          "meaningZh": "採集狩獵者",
+          "example": "The Awa are an indigenous people who live in the Brazilian Amazon in the northeastern state of Maranhão, and they're hunter-gatherers, so they depend on the forest for pretty much everything, such as food, water, shelter.",
+          "highlight": "hunter-gatherers"
+        },
+        {
+          "word": "deforestation",
+          "kkPhonetic": "/diˌfɔrɪˈsteʃən/",
+          "partOfSpeech": "n.",
+          "level": "B2",
+          "meaningZh": "濫伐森林",
+          "example": "After it was built to transport iron ore from a major mine, lots of outsiders also arrived, lots of farmers, there was a lot of deforestation.",
+          "highlight": "deforestation"
+        },
+        {
+          "word": "logger",
+          "kkPhonetic": "/ˈlɔɡɚ/",
+          "partOfSpeech": "n.",
+          "level": "C1",
+          "meaningZh": "伐木工",
+          "example": "Their territory is facing an extreme drought, and it's also being invaded by loggers, poachers, drug traffickers, and even cattle ranchers over the last decade.",
+          "highlight": "loggers"
+        },
+        {
+          "word": "poacher",
+          "kkPhonetic": "/ˈpotʃɚ/",
+          "partOfSpeech": "n.",
+          "level": "C1",
+          "meaningZh": "偷獵者",
+          "example": "Their territory is facing an extreme drought, and it's also being invaded by loggers, poachers, drug traffickers, and even cattle ranchers over the last decade.",
+          "highlight": "poachers"
+        },
+        {
+          "word": "Amazon",
+          "kkPhonetic": "/ˈæməzɑn/",
+          "partOfSpeech": "prop. n.",
+          "level": "B1",
+          "meaningZh": "亞馬遜（南美洲廣袤的雨林區域，本集探討在此生活的與世隔絕原住民）",
+          "example": "Deep in the Amazon Rainforest, there are tribes who live like that.",
+          "highlight": "Amazon"
+        },
+        {
+          "word": "Brazil",
+          "kkPhonetic": "/brəˈzɪl/",
+          "partOfSpeech": "prop. n.",
+          "level": "A1",
+          "meaningZh": "巴西（南美洲國家，本集介紹其境內原住民領地政策與隔離部落現狀）",
+          "example": "It's not that they're living there unaware that they live in Brazil and there's people around.",
+          "highlight": "Brazil"
+        },
+        {
+          "word": "Maranhão",
+          "kkPhonetic": "/ˌmærənˈjaʊ/",
+          "partOfSpeech": "prop. n.",
+          "level": "C2",
+          "meaningZh": "馬拉尼昂州（巴西東北部的一個州，阿瓦族原住民居住於該州的雨林中）",
+          "example": "The Awa are an indigenous people who live in the Brazilian Amazon in the northeastern state of Maranhão, and they're hunter-gatherers, so they depend on the forest for pretty much everything, such as food, water, shelter.",
+          "highlight": "Maranhão"
+        },
+        {
+          "word": "Araribóia",
+          "kkPhonetic": "/ˌɑrɑrɪˈbɔɪə/",
+          "partOfSpeech": "prop. n.",
+          "level": "C2",
+          "meaningZh": "阿拉里波亞（巴西境內的一塊雨林領地，為本集所討論的阿瓦小群體生活之處）",
+          "example": "This specific group we're talking about is small, around 20 people, and they live in a territory called Araribóia, which is this huge patch of rainforest surrounded by heavily deforested land.",
+          "highlight": "Araribóia"
+        }
+      ]
+    }
+  },
+  "spotifyUrl": "https://open.spotify.com/episode/2xfvE1MKYMU0jr4Wf6gPwY"
+}
