@@ -1,0 +1,340 @@
+{
+  "id": "477679f828940a44",
+  "title": "South Korea's exam revision guru",
+  "description": "<p>South Korea has some of the toughest exams in the world. The country comes to a halt during the eight-hour Suneung - the university entry exam. Planes are grounded and construction is paused to allow students to concentrate. </p><p>But there have recently been high profile cheating scandals with some candidates admitting using smart devices and AI to help them pass. One student who became caught up in the scandal was Lee Jin-Woo. He's known for getting near perfect scores on the Suneung and a notoriously tough law exam. So how did he do it? He published a book full of tips to help other students, but cheating rumours swirled. </p><p>Lee Jin-Woo denied ever cheating on any exams and a few weeks ago, he was found dead. The BBC’s Seoul correspondent, Jake Kwon, explains what happened to Lee Jin-Woo and whether his death has changed attitudes to the country’s exam system. We also hear from Yoojin and Ann-Marie on their experiences sitting the Suneung and the pressures faced by students in South Korea. </p><p>Instagram: @bbcwhatintheworld\nEmail: <a href=\"mailto:whatintheworld@bbc.co.uk\">whatintheworld@bbc.co.uk</a>\nWhatsApp: +44 330 12 33 22 6\nPresenter: Hannah Gelbart\nProducers: Mollie Perella and Emily Horler \nEditor: Verity Wilde</p>",
+  "publishedAt": "2026-12-29T14:30:00+00:00",
+  "bbcUrl": "http://www.bbc.co.uk/programmes/w3ct990w",
+  "summaryZh": "本集 BBC 節目《What in the World》探討韓國高壓的大學入學考試 Suneung 與國家考試制度，以及考試專家李晉宇疑因捲入作弊爭議而自殺身亡的悲劇。李晉宇因在 Suneung 等難關中取得近乎完美的成績並出版複習指南而知名，卻遭質疑使用 AI 或智慧裝置作弊。在預定進行公開直播測試驗證實力的當天，他被發現身亡。BBC 記者 Jake Kwon 及韓國學生於節目中剖析了韓國社會極端的應試壓力、政府嚴加打擊作弊的政策，以及大眾對現行統一考試制度的反思。",
+  "summaryEn": "This episode of What in the World examines the intense exam culture in South Korea, focusing on the university entrance exam, the Suneung, and the tragic story of Lee Jin-Woo, a famous exam guru accused of cheating. Known for achieving near-perfect scores and publishing a study guide, Lee faced widespread public suspicion over whether he used AI or smart devices. On the day he was set to take a live-streamed exam to prove his innocence, he was found dead in an apparent suicide. BBC Seoul correspondent Jake Kwon and Korean students discuss the immense academic pressure on young people, the government's severe anti-cheating measures, and the ongoing debate over the future of national standardized exams.",
+  "studySets": {
+    "practical": {
+      "vocabulary": [
+        {
+          "word": "prepare",
+          "kkPhonetic": "/prɪˈpɛr/",
+          "partOfSpeech": "verb",
+          "level": "A2",
+          "meaningZh": "準備",
+          "example": "Honestly, preparing for this exam in high school was really hard, and I was always thinking why do I have to study for this?",
+          "highlight": "preparing"
+        },
+        {
+          "word": "useless",
+          "kkPhonetic": "/ˈjuslɪs/",
+          "partOfSpeech": "adjective",
+          "level": "A2",
+          "meaningZh": "無用的",
+          "example": "Like, it just seems useless.",
+          "highlight": "useless"
+        },
+        {
+          "word": "effort",
+          "kkPhonetic": "/ˈɛfɚt/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "努力",
+          "example": "I do think that going through the process and just trying to put that much effort into something at a young age can really help you succeed later on in life.",
+          "highlight": "effort"
+        },
+        {
+          "word": "succeed",
+          "kkPhonetic": "/səkˈsid/",
+          "partOfSpeech": "verb",
+          "level": "A2",
+          "meaningZh": "成功",
+          "example": "I do think that going through the process and just trying to put that much effort into something at a young age can really help you succeed later on in life.",
+          "highlight": "succeed"
+        },
+        {
+          "word": "dislike",
+          "kkPhonetic": "/dɪsˈlaɪk/",
+          "partOfSpeech": "verb",
+          "level": "A2",
+          "meaningZh": "不喜歡",
+          "example": "I actually took the suneung myself, but I went back to the States for university because I really disliked the Korean education system.",
+          "highlight": "disliked"
+        },
+        {
+          "word": "understanding",
+          "kkPhonetic": "/ˌʌndɚˈstændɪŋ/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "理解",
+          "example": "I felt that Korea's education system valued test-taking skills and memorization over things that actually matter like creativity, curiosity, and actually understanding what you were learning.",
+          "highlight": "understanding"
+        },
+        {
+          "word": "improvement",
+          "kkPhonetic": "/ɪmˈpruvmənt/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "進步",
+          "example": "Well, I think it begins with the fact that his improvement really does seem quite superhuman, and he said it was due to his method.",
+          "highlight": "improvement"
+        },
+        {
+          "word": "suspicious",
+          "kkPhonetic": "/səˈspɪʃəs/",
+          "partOfSpeech": "adjective",
+          "level": "B1",
+          "meaningZh": "懷疑的",
+          "example": "And people also became suspicious that he was cheating.",
+          "highlight": "suspicious"
+        },
+        {
+          "word": "deadline",
+          "kkPhonetic": "/ˈdɛdˌlaɪn/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "截止期限",
+          "example": "And when the deadline came, the organizer, he called it off, and he asked Lee Jin-woo's friends to check up on him, because at this point he actually feared for Lee Jin-woo's health.",
+          "highlight": "deadline"
+        },
+        {
+          "word": "expectation",
+          "kkPhonetic": "/ˌɛkspɛkˈteʃən/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "期望",
+          "example": "Many other experts also did point out that, you know, Lee Jin-woo was simply kind of acting according to the expectation that is set up in South Korean society.",
+          "highlight": "expectation"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "look back",
+          "highlight": "looking back",
+          "meaningZh": "回顧",
+          "example": "But looking back, I learned so much from the process."
+        },
+        {
+          "phrase": "break down",
+          "highlight": "break this down",
+          "meaningZh": "分析；拆解說明",
+          "example": "We're going to break this down now with Jake Kwon, who's the BBC South Korea correspondent in Seoul."
+        },
+        {
+          "phrase": "point out",
+          "highlight": "point out",
+          "meaningZh": "指出",
+          "example": "Many other experts also did point out that, you know, Lee Jin-woo was simply kind of acting according to the expectation that is set up in South Korean society."
+        },
+        {
+          "phrase": "call off",
+          "highlight": "called it off",
+          "meaningZh": "取消",
+          "example": "And when the deadline came, the organizer, he called it off, and he asked Lee Jin-woo's friends to check up on him, because at this point he actually feared for Lee Jin-woo's health."
+        },
+        {
+          "phrase": "check up on",
+          "highlight": "check up on",
+          "meaningZh": "關心；確認…的狀況",
+          "example": "And when the deadline came, the organizer, he called it off, and he asked Lee Jin-woo's friends to check up on him, because at this point he actually feared for Lee Jin-woo's health."
+        }
+      ]
+    },
+    "advanced": {
+      "vocabulary": [
+        {
+          "word": "backlash",
+          "kkPhonetic": "/ˈbækˌlæʃ/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "強烈反彈",
+          "example": "Facing a backlash from students, the government has since been scrambling to cheat-proof the country's exam system.",
+          "highlight": "backlash"
+        },
+        {
+          "word": "scramble",
+          "kkPhonetic": "/ˈskræmbəl/",
+          "partOfSpeech": "verb",
+          "level": "C1",
+          "meaningZh": "急忙應對",
+          "example": "Facing a backlash from students, the government has since been scrambling to cheat-proof the country's exam system.",
+          "highlight": "scrambling"
+        },
+        {
+          "word": "fortitude",
+          "kkPhonetic": "/ˈfɔrtəˌtud/",
+          "partOfSpeech": "noun",
+          "level": "C2",
+          "meaningZh": "堅韌意志",
+          "example": "We spoke to some of the students who were going into the suneung and they said that adapting to this condition, the the mental fortitude is just as important as studying, because a lot of them, you know, they lose their nerves, they have crazy bellyaches, and they lose their sleep.",
+          "highlight": "fortitude"
+        },
+        {
+          "word": "prosecution",
+          "kkPhonetic": "/ˌprɑsəˈkjuʃən/",
+          "partOfSpeech": "noun",
+          "level": "C1",
+          "meaningZh": "起訴",
+          "example": "Those six students who had done more, like looking at their phone during the exam or wearing a smart glasses, they will actually be facing some prosecution, and it looks like the government will move to ban them from taking the test for the next 10 years.",
+          "highlight": "prosecution"
+        },
+        {
+          "word": "bounty",
+          "kkPhonetic": "/ˈbaʊnti/",
+          "partOfSpeech": "noun",
+          "level": "C1",
+          "meaningZh": "懸賞金",
+          "example": "And he also set out a bounty of 100 million won, this is about $75,000 US dollars or some £58,000 pounds, for each cheat reported.",
+          "highlight": "bounty"
+        },
+        {
+          "word": "replicate",
+          "kkPhonetic": "/ˈrɛpləˌket/",
+          "partOfSpeech": "verb",
+          "level": "C1",
+          "meaningZh": "重現複製",
+          "example": "So he became a bit of a celebrity among students who were trying to replicate his his result.",
+          "highlight": "replicate"
+        },
+        {
+          "word": "superhuman",
+          "kkPhonetic": "/ˌsupɚˈhjumən/",
+          "partOfSpeech": "adjective",
+          "level": "C1",
+          "meaningZh": "超乎常人的",
+          "example": "Well, I think it begins with the fact that his improvement really does seem quite superhuman, and he said it was due to his method.",
+          "highlight": "superhuman"
+        },
+        {
+          "word": "admission",
+          "kkPhonetic": "/ədˈmɪʃən/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "承認",
+          "example": "Even though Lee Jin-woo never admitted to cheating, a lot of people took his death as an admission of guilt.",
+          "highlight": "admission"
+        },
+        {
+          "word": "manhunt",
+          "kkPhonetic": "/ˈmænˌhʌnt/",
+          "partOfSpeech": "noun",
+          "level": "C2",
+          "meaningZh": "媒體追捕",
+          "example": "And, you know, this crazy media manhunt, all these, you know, attention given to whether someone was cheating or not, you know, who does well in the exam, who does not do well in the exam, it may have been just too much pressure for one person to withstand.",
+          "highlight": "manhunt"
+        },
+        {
+          "word": "withstand",
+          "kkPhonetic": "/wɪðˈstænd/",
+          "partOfSpeech": "verb",
+          "level": "C1",
+          "meaningZh": "承受",
+          "example": "And, you know, this crazy media manhunt, all these, you know, attention given to whether someone was cheating or not, you know, who does well in the exam, who does not do well in the exam, it may have been just too much pressure for one person to withstand.",
+          "highlight": "withstand"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "cheat-proof",
+          "highlight": "cheat-proof",
+          "meaningZh": "防範作弊",
+          "example": "Facing a backlash from students, the government has since been scrambling to cheat-proof the country's exam system."
+        },
+        {
+          "phrase": "lose one's nerve",
+          "highlight": "lose their nerves",
+          "meaningZh": "慌張失措",
+          "example": "We spoke to some of the students who were going into the suneung and they said that adapting to this condition, the the mental fortitude is just as important as studying, because a lot of them, you know, they lose their nerves, they have crazy bellyaches, and they lose their sleep."
+        },
+        {
+          "phrase": "admission of guilt",
+          "highlight": "admission of guilt",
+          "meaningZh": "認罪聲明",
+          "example": "Even though Lee Jin-woo never admitted to cheating, a lot of people took his death as an admission of guilt."
+        },
+        {
+          "phrase": "hold publicly accountable",
+          "highlight": "being held publicly accountable",
+          "meaningZh": "被公開追究責任",
+          "example": "It kind of shows where academic pressure can lead, and also that mentality, those accusations of cheating and being held publicly accountable."
+        },
+        {
+          "phrase": "soul searching",
+          "highlight": "soul searching",
+          "meaningZh": "深刻自省",
+          "example": "And I think there was a bit of a soul searching."
+        }
+      ]
+    },
+    "topic": {
+      "vocabulary": [
+        {
+          "word": "suneung",
+          "kkPhonetic": "/suːˈnʌŋ/",
+          "partOfSpeech": "noun",
+          "level": "C1",
+          "meaningZh": "修能測驗（韓國的大學學業能力測驗）",
+          "example": "We're talking about exams in South Korea, including the university entrance exam, the suneung, which we've talked about before because these are some of the toughest exams in the world.",
+          "highlight": "suneung"
+        },
+        {
+          "word": "memorization",
+          "kkPhonetic": "/ˌmɛmrəˈzeʃən/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "死記硬背；背誦",
+          "example": "I felt that Korea's education system valued test-taking skills and memorization over things that actually matter like creativity, curiosity, and actually understanding what you were learning.",
+          "highlight": "memorization"
+        },
+        {
+          "word": "midterm",
+          "kkPhonetic": "/ˈmɪdˌtɝm/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "期中考試",
+          "example": "You know, in the schools you have your midterms and your finals, and then you have the major one, the university entrance exam, which is called the suneung.",
+          "highlight": "midterms"
+        },
+        {
+          "word": "final",
+          "kkPhonetic": "/ˈfaɪnl/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "期末考試",
+          "example": "You know, in the schools you have your midterms and your finals, and then you have the major one, the university entrance exam, which is called the suneung.",
+          "highlight": "finals"
+        },
+        {
+          "word": "cheating",
+          "kkPhonetic": "/ˈtʃitɪŋ/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "作弊行為",
+          "example": "So, how common is cheating on the exams?",
+          "highlight": "cheating"
+        },
+        {
+          "word": "disqualify",
+          "kkPhonetic": "/dɪsˈkwɑləˌfaɪ/",
+          "partOfSpeech": "verb",
+          "level": "B2",
+          "meaningZh": "被取消資格",
+          "example": "A lot of these students will be disqualified.",
+          "highlight": "disqualified"
+        },
+        {
+          "word": "South Korea",
+          "kkPhonetic": "/saʊθ kəˈriə/",
+          "partOfSpeech": "noun",
+          "level": "A1",
+          "meaningZh": "南韓；本集集中的核心國家，探討其極高壓的大學入學考試制度與防弊機制。",
+          "example": "We're talking about exams in South Korea, including the university entrance exam, the suneung, which we've talked about before because these are some of the toughest exams in the world.",
+          "highlight": "South Korea"
+        },
+        {
+          "word": "Seoul",
+          "kkPhonetic": "/soʊl/",
+          "partOfSpeech": "noun",
+          "level": "A2",
+          "meaningZh": "首爾；南韓首都，BBC 駐地記者在此進行報導與觀察現場情勢。",
+          "example": "We're going to break this down now with Jake Kwon, who's the BBC South Korea correspondent in Seoul.",
+          "highlight": "Seoul"
+        }
+      ]
+    }
+  },
+  "spotifyUrl": "https://open.spotify.com/episode/23CYLpah9jNH9TatNUazY9"
+}
