@@ -1,0 +1,340 @@
+{
+  "id": "0e4079b4e377dcc6",
+  "title": "Gen Z on life in Cuba",
+  "description": "<p>How do you go out with your friends, get to uni, play video games, or plan for your future, in a country with constant blackouts and fuel shortages?</p><p>This week, the big story everyone’s talking about is Cuba after the US attacked a shipyard in the capital Havana on Monday. In this episode, we’re hearing from two students - Sebastián, who’s 19, and Nataly, 21, about what it’s like living there now.</p><p>If you’re after some more context about the attack in Havana, listen to our episode: Why did the US attack Cuba?</p><p>Instagram: @bbcwhatintheworld\nEmail: <a href=\"mailto:whatintheworld@bbc.co.uk\">whatintheworld@bbc.co.uk</a>\nWhatsApp: +44 330 12 33 22 6\nPresenter: Hannah Gelbart\nProducers: Mollie Perella, Baldeep Chahal and Benita Barden\nEditor: Harriet Oliver</p>",
+  "publishedAt": "2026-12-31T14:30:00+00:00",
+  "bbcUrl": "http://www.bbc.co.uk/programmes/w3ct995d",
+  "summaryZh": "本集 BBC 節目《What in the World》探討古巴 Z 世代青年在美國攻擊哈瓦那造船廠事件後，以及面對頻繁停電與燃料短缺時的日常生活與困境。主持人 Hannah Gelbart 採訪了兩位古巴大學生——19 歲的 Sebastián 與 21 歲的 Nataly。他們分享了在缺乏電力、交通不便及經濟壓力下生存的真實狀況，並表達對未來的不安。雖然他們熱愛自己的國家與文化，但也坦言若現狀無法改善，未來可能必須選擇離開古巴以尋求更好的發展機會。",
+  "summaryEn": "In this episode of What in the World, host Hannah Gelbart speaks with two Cuban university students, 19-year-old Sebastián and 21-year-old Nataly, about daily life and uncertainty in Cuba following a recent US attack on a Havana shipyard. The students describe navigating severe power outages lasting dozens of hours, transportation shortages, and economic hardship. Although both express deep affection for their country and culture, they admit feeling anxious about the future and acknowledge that they may eventually need to leave Cuba to achieve their goals.",
+  "studySets": {
+    "practical": {
+      "vocabulary": [
+        {
+          "word": "childhood",
+          "kkPhonetic": "/ˈtʃaɪldˌhʊd/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "童年",
+          "example": "I had a great childhood, actually.",
+          "highlight": "childhood"
+        },
+        {
+          "word": "countryside",
+          "kkPhonetic": "/ˈkʌntriˌsaɪd/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "鄉下",
+          "example": "I live in the countryside.",
+          "highlight": "countryside"
+        },
+        {
+          "word": "scared",
+          "kkPhonetic": "/skɛrd/",
+          "partOfSpeech": "adjective",
+          "level": "A2",
+          "meaningZh": "害怕的",
+          "example": "At first, I wasn't scared.",
+          "highlight": "scared"
+        },
+        {
+          "word": "difficult",
+          "kkPhonetic": "/ˈdɪfəkəlt/",
+          "partOfSpeech": "adjective",
+          "level": "A2",
+          "meaningZh": "困難的",
+          "example": "I don't live close to to my college, and getting there was really difficult.",
+          "highlight": "difficult"
+        },
+        {
+          "word": "normal",
+          "kkPhonetic": "/ˈnɔrml/",
+          "partOfSpeech": "adjective",
+          "level": "A2",
+          "meaningZh": "正常的",
+          "example": "That's not normal.",
+          "highlight": "normal"
+        },
+        {
+          "word": "important",
+          "kkPhonetic": "/ɪmˈpɔrtnt/",
+          "partOfSpeech": "adjective",
+          "level": "A2",
+          "meaningZh": "重要的",
+          "example": "It's very important to have the professor in front of you explaining the the topics.",
+          "highlight": "important"
+        },
+        {
+          "word": "experience",
+          "kkPhonetic": "/ɪkˈspɪrɪəns/",
+          "partOfSpeech": "verb",
+          "level": "B1",
+          "meaningZh": "經歷",
+          "example": "We've been experiencing blackouts for 30 hours, 40 hours.",
+          "highlight": "experiencing"
+        },
+        {
+          "word": "happen",
+          "kkPhonetic": "/ˈhæpən/",
+          "partOfSpeech": "verb",
+          "level": "A2",
+          "meaningZh": "發生",
+          "example": "We don't know what's going to happen.",
+          "highlight": "happen"
+        },
+        {
+          "word": "movie",
+          "kkPhonetic": "/ˈmuvi/",
+          "partOfSpeech": "noun",
+          "level": "A2",
+          "meaningZh": "電影",
+          "example": "I love watching movies.",
+          "highlight": "movies"
+        },
+        {
+          "word": "college",
+          "kkPhonetic": "/ˈkɑlɪdʒ/",
+          "partOfSpeech": "noun",
+          "level": "A2",
+          "meaningZh": "大學",
+          "example": "I don't live close to to my college, and getting there was really difficult.",
+          "highlight": "college"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "take a step back",
+          "highlight": "take a little step back",
+          "meaningZh": "回顧",
+          "example": "I want to take a little step back in time, and I want to hear about your childhoods."
+        },
+        {
+          "phrase": "look back",
+          "highlight": "Looking back",
+          "meaningZh": "回想",
+          "example": "Looking back in time, I think it's sad cuz I was born in 2007."
+        },
+        {
+          "phrase": "in front of",
+          "highlight": "in front of",
+          "meaningZh": "在……前面",
+          "example": "It's very important to have the professor in front of you explaining the the topics."
+        },
+        {
+          "phrase": "hang out",
+          "highlight": "hang out",
+          "meaningZh": "聚聚",
+          "example": "We hang out to to play dominoes."
+        },
+        {
+          "phrase": "grow up",
+          "highlight": "growing up",
+          "meaningZh": "長大",
+          "example": "I want to hear what you loved about growing up in Cuba and what your childhoods were like."
+        }
+      ]
+    },
+    "advanced": {
+      "vocabulary": [
+        {
+          "word": "tense",
+          "kkPhonetic": "/tɛns/",
+          "partOfSpeech": "adj.",
+          "level": "B2",
+          "meaningZh": "緊繃的",
+          "example": "Well, currently, I think it's it's a general feeling, we are all tense.",
+          "highlight": "tense"
+        },
+        {
+          "word": "conscious",
+          "kkPhonetic": "/ˈkɑnʃəs/",
+          "partOfSpeech": "adj.",
+          "level": "B2",
+          "meaningZh": "有意識的",
+          "example": "So, I was conscious in, you know, 2014, 2015, 2016.",
+          "highlight": "conscious"
+        },
+        {
+          "word": "survive",
+          "kkPhonetic": "/sɚˈvaɪv/",
+          "partOfSpeech": "v.",
+          "level": "B2",
+          "meaningZh": "求生",
+          "example": "But of course, living now here feels like surviving.",
+          "highlight": "surviving"
+        },
+        {
+          "word": "blackout",
+          "kkPhonetic": "/ˈblækˌaʊt/",
+          "partOfSpeech": "n.",
+          "level": "B2",
+          "meaningZh": "停電",
+          "example": "We've been experiencing blackouts for 30 hours, 40 hours.",
+          "highlight": "blackouts"
+        },
+        {
+          "word": "province",
+          "kkPhonetic": "/ˈprɑvɪns/",
+          "partOfSpeech": "n.",
+          "level": "B2",
+          "meaningZh": "省分",
+          "example": "I can't imagine people in other provinces like Natalie, exactly.",
+          "highlight": "provinces"
+        },
+        {
+          "word": "chore",
+          "kkPhonetic": "/tʃɔr/",
+          "partOfSpeech": "n.",
+          "level": "B2",
+          "meaningZh": "家事",
+          "example": "Are you going to do the house chores?",
+          "highlight": "chores"
+        },
+        {
+          "word": "decompress",
+          "kkPhonetic": "/ˌdikəmˈprɛs/",
+          "partOfSpeech": "v.",
+          "level": "C2",
+          "meaningZh": "舒緩壓力",
+          "example": "So, if you don't have any type of hobbies, or or anything that you can just decompress of that stress, you can live here.",
+          "highlight": "decompress"
+        },
+        {
+          "word": "uncertainty",
+          "kkPhonetic": "/ʌnˈsɝtəntɪ/",
+          "partOfSpeech": "n.",
+          "level": "B2",
+          "meaningZh": "不確定性",
+          "example": "Where do you see your future, and how do you feel about it given all the uncertainty right now?",
+          "highlight": "uncertainty"
+        },
+        {
+          "word": "guarantee",
+          "kkPhonetic": "/ˌɡærənˈti/",
+          "partOfSpeech": "n.",
+          "level": "B2",
+          "meaningZh": "保障",
+          "example": "So, we don't have any guarantee that this is the only thing they're going to do.",
+          "highlight": "guarantee"
+        },
+        {
+          "word": "identity",
+          "kkPhonetic": "/aɪˈdɛntətɪ/",
+          "partOfSpeech": "n.",
+          "level": "B2",
+          "meaningZh": "身分認同",
+          "example": "I love my country, I love my culture, and I love Cuban as a whole, as a personality, the identity of being Cuban.",
+          "highlight": "identity"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "take a step back",
+          "highlight": "take a little step back",
+          "meaningZh": "回顧過去",
+          "example": "I want to take a little step back in time, and I want to hear about your childhoods."
+        },
+        {
+          "phrase": "look back in time",
+          "highlight": "Looking back in time",
+          "meaningZh": "回想過去",
+          "example": "Looking back in time, I think it's sad cuz I was born in 2007."
+        },
+        {
+          "phrase": "electric power",
+          "highlight": "electric power",
+          "meaningZh": "電力供應",
+          "example": "We really want like food, electric power, water, and transportation."
+        },
+        {
+          "phrase": "distract oneself",
+          "highlight": "distract themselves",
+          "meaningZh": "分散注意力",
+          "example": "I think most of Cubans are uh playing dominoes at night on the streets to distract themselves from the the electricity situation."
+        },
+        {
+          "phrase": "as a whole",
+          "highlight": "as a whole",
+          "meaningZh": "作為一個整體",
+          "example": "I love my country, I love my culture, and I love Cuban as a whole, as a personality, the identity of being Cuban."
+        }
+      ]
+    },
+    "topic": {
+      "vocabulary": [
+        {
+          "word": "shipyard",
+          "kkPhonetic": "/ˈʃɪpˌjɑrd/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "造船廠",
+          "example": "We're talking about Cuba because this week, the US attacked a shipyard in the capital, Havana, and we answered some of the big questions that you've been searching for online in our episode yesterday.",
+          "highlight": "shipyard"
+        },
+        {
+          "word": "hitchhike",
+          "kkPhonetic": "/ˈhɪtʃˌhaɪk/",
+          "partOfSpeech": "verb",
+          "level": "B2",
+          "meaningZh": "搭順風車",
+          "example": "You have to hitchhike.",
+          "highlight": "hitchhike"
+        },
+        {
+          "word": "domino",
+          "kkPhonetic": "/ˈdɑməˌnoʊ/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "西洋骨牌（多米諾骨牌）",
+          "example": "We hang out to to play dominoes.",
+          "highlight": "dominoes"
+        },
+        {
+          "word": "patriotism",
+          "kkPhonetic": "/ˈpeɪtrɪəˌtɪzəm/",
+          "partOfSpeech": "noun",
+          "level": "C1",
+          "meaningZh": "愛國主義",
+          "example": "I don't want to stay here just to work as something I don't like or something that doesn't fit me, and having to manage eating and surviving and stuff just because patriotism.",
+          "highlight": "patriotism"
+        },
+        {
+          "word": "Cuba",
+          "kkPhonetic": "/ˈkjubə/",
+          "partOfSpeech": "noun",
+          "level": "A2",
+          "meaningZh": "古巴，本集討論其居民面臨電力短缺與生活危機的加勒比海國家。",
+          "example": "We're talking about Cuba because this week, the US attacked a shipyard in the capital, Havana, and we answered some of the big questions that you've been searching for online in our episode yesterday.",
+          "highlight": "Cuba"
+        },
+        {
+          "word": "Havana",
+          "kkPhonetic": "/həˈvænə/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "哈瓦那，古巴首都，為本集受訪學生所在城市及造船廠遭襲地點。",
+          "example": "Well, I'm in Havana.",
+          "highlight": "Havana"
+        },
+        {
+          "word": "Mayabeque",
+          "kkPhonetic": "/ˌmɑjɑˈbɛkeɪ/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "瑪亞貝克，古巴的一個省份，為受訪學生 Natalie 的家鄉所在地。",
+          "example": "I'm from Mayabeque.",
+          "highlight": "Mayabeque"
+        },
+        {
+          "word": "Güines",
+          "kkPhonetic": "/ˈɡwinɛs/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "維內斯，古巴鄉村的小鎮，為受訪學生 Sebastían 度過童年的地方。",
+          "example": "I grew up in a little town in the countryside, in Güines, it's called.",
+          "highlight": "Güines"
+        }
+      ]
+    }
+  },
+  "spotifyUrl": "https://open.spotify.com/episode/75TBfZkKK6viig4icbAL3O"
+}
