@@ -1,0 +1,331 @@
+{
+  "id": "51906178b871181b",
+  "title": "Can you actually cure a hangover?",
+  "description": "<p>Headaches, feeling sick, tired and anxious - some of the things you might experience with a hangover. But it’s all worth it for the night out…right?!</p><p>Have you ever wondered what’s going on in your body when you’re hungover? And why there is no simple cure? We hear about your hangover cures from all over the world. And the BBC’s health and science correspondent James Gallagher breaks down the science of a hangover for us. </p><p>Instagram: @bbcwhatintheworld\nEmail: <a href=\"mailto:whatintheworld@bbc.co.uk\">whatintheworld@bbc.co.uk</a>\nWhatsApp: +44 330 12 33 22 6\nPresenter: Hannah Gelbart\nProducer: Mollie Perella \nEditor: Verity Wilde</p>",
+  "publishedAt": "2027-01-01T14:30:00+00:00",
+  "bbcUrl": "http://www.bbc.co.uk/programmes/w3ct8q6r",
+  "summaryZh": "本集 BBC 節目《What in the World》探討宿醉成因與解酒方法背後的科學原理。主持人 Hannah Gelbart 與 BBC 健康與科學記者 James Gallagher 討論了各種解酒偏方，並說明宿醉是由脫水、睡眠品質下降、腸胃刺激、肝臟代謝產生的毒性乙醛及酒精戒斷反應等多重因素引發。專家指出，基因、體型與肝臟酵素會影響酒精代謝速度，目前並沒有神奇的宿醉根治法，最佳預防方式是在飲酒間隙喝水、適量進食與控制飲酒量，宿醉時則需透過補水與休息讓身體恢復。",
+  "summaryEn": "In this episode of What in the World, host Hannah Gelbart and BBC health and science correspondent James Gallagher explore the science behind hangovers and why there is no magic cure. They discuss various listener-submitted remedies and explain that hangovers are caused by a combination of dehydration, sleep disruption, gut irritation, toxic acetaldehyde, and mild alcohol withdrawal. Gallagher notes that genetics, body size, and liver enzymes affect how fast individuals process alcohol. Ultimately, the only real cure is giving the body time to recover through rest, hydration, and food, while the best prevention is pacing drinks, staying hydrated, and avoiding overconsumption.",
+  "studySets": {
+    "practical": {
+      "vocabulary": [
+        {
+          "word": "advice",
+          "kkPhonetic": "/ədˈvaɪs/",
+          "partOfSpeech": "noun",
+          "level": "A2",
+          "meaningZh": "建議",
+          "example": "No, they're not medically proven, but someone who can give us the advice we all need right now is the BBC's Health and Science Correspondent James Gallagher, who's in the studio with me.",
+          "highlight": "advice"
+        },
+        {
+          "word": "rest",
+          "kkPhonetic": "/rɛst/",
+          "partOfSpeech": "verb",
+          "level": "A2",
+          "meaningZh": "休息",
+          "example": "So when I've had a few drinks, my personal go-to is like a bit heavy on the electrolytes, and I try to have lots of naps because I find that if I rest, every time I wake up, I feel a little bit better.",
+          "highlight": "rest"
+        },
+        {
+          "word": "fresh",
+          "kkPhonetic": "/frɛʃ/",
+          "partOfSpeech": "adjective",
+          "level": "A2",
+          "meaningZh": "新鮮的",
+          "example": "It's just like, the fresh air, particularly like January in northern Europe, cold, right?",
+          "highlight": "fresh"
+        },
+        {
+          "word": "quality",
+          "kkPhonetic": "/ˈkwɑləti/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "品質",
+          "example": "But also, if you've had a big night out and then alcohol disrupts the quality of the sleep that you get as well.",
+          "highlight": "quality"
+        },
+        {
+          "word": "headache",
+          "kkPhonetic": "/ˈhɛdˌek/",
+          "partOfSpeech": "noun",
+          "level": "A2",
+          "meaningZh": "頭痛",
+          "example": "Mm, that explains the headache, the stomach ache, the dry mouth.",
+          "highlight": "headache"
+        },
+        {
+          "word": "matter",
+          "kkPhonetic": "/ˈmætɚ/",
+          "partOfSpeech": "verb",
+          "level": "B1",
+          "meaningZh": "重要",
+          "example": "Having something to eat, I like, some people argue that it matters exactly what you have.",
+          "highlight": "matters"
+        },
+        {
+          "word": "suffer",
+          "kkPhonetic": "/ˈsʌfɚ/",
+          "partOfSpeech": "verb",
+          "level": "B1",
+          "meaningZh": "受苦",
+          "example": "If you have like a tiny wee little mouse and a gigantic blue whale and you give them both a bottle of wine, something tells you that one of them's going to suffer more from the alcohol than the other.",
+          "highlight": "suffer"
+        },
+        {
+          "word": "consequence",
+          "kkPhonetic": "/ˈkɑnsəˌkwɛns/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "後果",
+          "example": "You know, it's like there's going to be consequences the next day.",
+          "highlight": "consequences"
+        },
+        {
+          "word": "wake",
+          "kkPhonetic": "/wek/",
+          "partOfSpeech": "verb",
+          "level": "A2",
+          "meaningZh": "醒來",
+          "example": "My trick for hangover is to get a cup of ginger tea in the morning when I wake 'cause it helps with the nausea.",
+          "highlight": "wake"
+        },
+        {
+          "word": "toxic",
+          "kkPhonetic": "/ˈtɑksɪk/",
+          "partOfSpeech": "adjective",
+          "level": "B1",
+          "meaningZh": "有毒的",
+          "example": "You turn, your liver turns alcohol into something called acetaldehyde, and that is toxic.",
+          "highlight": "toxic"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "on the back foot",
+          "highlight": "on the back foot",
+          "meaningZh": "處於被動劣勢",
+          "example": "I just wanted you on the back foot from the beginning."
+        },
+        {
+          "phrase": "night out",
+          "highlight": "night out",
+          "meaningZh": "晚上外出娛樂",
+          "example": "If you've got to go on a big, long drive, don't have a big night out beforehand and then go for a 6-hour drive the next day."
+        },
+        {
+          "phrase": "ride it out",
+          "highlight": "ride it out",
+          "meaningZh": "安然度過",
+          "example": "I mean, it's right it's quite difficult because ultimately the answer is just going to be to to let your body ride it out."
+        },
+        {
+          "phrase": "lose track of",
+          "highlight": "lose track of",
+          "meaningZh": "失去控制或忘記紀錄",
+          "example": "So it's not so much that mixing drinks is bad, but it becomes very easy to lose track of how much you've actually drunk."
+        },
+        {
+          "phrase": "in the first place",
+          "highlight": "in the first place",
+          "meaningZh": "起初",
+          "example": "Yeah, sadly the only hangover cure is not to have a hangover in the first place."
+        }
+      ]
+    },
+    "advanced": {
+      "vocabulary": [
+        {
+          "word": "delicate",
+          "kkPhonetic": "/ˈdɛləkət/",
+          "partOfSpeech": "adjective",
+          "level": "B2",
+          "meaningZh": "虛弱的",
+          "example": "You might be feeling a little bit delicate or even asking yourself, \"Is there anything you can do to cure that hangover?\"",
+          "highlight": "delicate"
+        },
+        {
+          "word": "masochistic",
+          "kkPhonetic": "/ˌmæsəˈkɪstɪk/",
+          "partOfSpeech": "adjective",
+          "level": "C2",
+          "meaningZh": "受虐狂般的",
+          "example": "My go-to hangover cure, and this this is like properly masochistic, I try and go for a run.",
+          "highlight": "masochistic"
+        },
+        {
+          "word": "euphoria",
+          "kkPhonetic": "/juˈfɔrɪə/",
+          "partOfSpeech": "noun",
+          "level": "C1",
+          "meaningZh": "狂喜",
+          "example": "You've gone from the euphoria and the buzz of your night out, and that is because your brain chemistry has been altered by that alcohol and you're reverting back to normal.",
+          "highlight": "euphoria"
+        },
+        {
+          "word": "cumulatively",
+          "kkPhonetic": "/ˈkjumjələtɪvli/",
+          "partOfSpeech": "adverb",
+          "level": "C1",
+          "meaningZh": "累積地",
+          "example": "So you've got all of those processes going on, all of which cumulatively give you a hangover.",
+          "highlight": "cumulatively"
+        },
+        {
+          "word": "hypothetical",
+          "kkPhonetic": "/ˌhaɪpəˈθɛtəkəl/",
+          "partOfSpeech": "adjective",
+          "level": "B2",
+          "meaningZh": "假設的",
+          "example": "This is a hypothetical situation.",
+          "highlight": "hypothetical"
+        },
+        {
+          "word": "susceptible",
+          "kkPhonetic": "/səˈsɛptəbəl/",
+          "partOfSpeech": "adjective",
+          "level": "C1",
+          "meaningZh": "易受影響的",
+          "example": "James, why is it that some people seem to be more susceptible to hangovers than others?",
+          "highlight": "susceptible"
+        },
+        {
+          "word": "genetics",
+          "kkPhonetic": "/dʒəˈnɛtɪks/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "遺傳特徵",
+          "example": "Um, so there are differences in people's genetics, so in their family history.",
+          "highlight": "genetics"
+        },
+        {
+          "word": "euphoric",
+          "kkPhonetic": "/juˈfɔrɪk/",
+          "partOfSpeech": "adjective",
+          "level": "C1",
+          "meaningZh": "愉快的",
+          "example": "But also, they probably need to consume a lot more in order to have that same euphoric feeling that some people have from alcohol in the first place.",
+          "highlight": "euphoric"
+        },
+        {
+          "word": "consequence",
+          "kkPhonetic": "/ˈkɑnsəˌkwɛns/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "後果",
+          "example": "You know, it's like there's going to be consequences the next day.",
+          "highlight": "consequences"
+        },
+        {
+          "word": "nausea",
+          "kkPhonetic": "/ˈnɔziə/",
+          "partOfSpeech": "noun",
+          "level": "C1",
+          "meaningZh": "噁心",
+          "example": "My trick for hangover is to get a cup of ginger tea in the morning when I wake 'cause it helps with the nausea.",
+          "highlight": "nausea"
+        }
+      ],
+      "phrases": [
+        {
+          "phrase": "on the back foot",
+          "highlight": "on the back foot",
+          "meaningZh": "處於被動劣勢",
+          "example": "I just wanted you on the back foot from the beginning."
+        },
+        {
+          "phrase": "worst-case scenario",
+          "highlight": "worst-case scenario",
+          "meaningZh": "最壞的情況",
+          "example": "So let me look at this worst-case scenario where I've been up till 3 in the morning, I've had too much to drink, um, but I've got to wake up at 7:00 a.m., come in, and record today's episode of the podcast."
+        },
+        {
+          "phrase": "ride it out",
+          "highlight": "ride it out",
+          "meaningZh": "安然度過",
+          "example": "I mean, it's right it's quite difficult because ultimately the answer is just going to be to to let your body ride it out."
+        },
+        {
+          "phrase": "keep a grip on",
+          "highlight": "keep a grip on",
+          "meaningZh": "掌控狀況",
+          "example": "It's like, well, how much alcohol have I had is much harder to keep a grip on than if you've just been drinking one drink all night."
+        },
+        {
+          "phrase": "lose track of",
+          "highlight": "lose track of",
+          "meaningZh": "搞不清；失去記錄",
+          "example": "So it's not so much that mixing drinks is bad, but it becomes very easy to lose track of how much you've actually drunk."
+        }
+      ]
+    },
+    "topic": {
+      "vocabulary": [
+        {
+          "word": "hangover",
+          "kkPhonetic": "/ˈhæŋˌoʊvɚ/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "宿醉（飲酒過量後產生的生理不適感）",
+          "example": "Is there anything you can do to cure that hangover?",
+          "highlight": "hangover"
+        },
+        {
+          "word": "hydrated",
+          "kkPhonetic": "/ˈhaɪˌdretɪd/",
+          "partOfSpeech": "adjective",
+          "level": "B2",
+          "meaningZh": "水分充足的（體內維持足夠水分狀態）",
+          "example": "I make it a rule to drink a lot of water throughout the night, staying hydrated between the drinks saves me and prevents the the worst scenario of dehydration before it even starts.",
+          "highlight": "hydrated"
+        },
+        {
+          "word": "electrolyte",
+          "kkPhonetic": "/ɪˈlɛktrəˌlaɪt/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "電解質（能幫助身體補充與調節水分平衡的物質）",
+          "example": "So when I've had a few drinks, my personal go-to is like a bit heavy on the electrolytes, and I try to have lots of naps because I find that if I rest, every time I wake up, I feel a little bit better.",
+          "highlight": "electrolytes"
+        },
+        {
+          "word": "acetaldehyde",
+          "kkPhonetic": "/ˌæsətˈældəˌhaɪd/",
+          "partOfSpeech": "noun",
+          "level": "C2",
+          "meaningZh": "乙醛（肝臟分解酒精時產生的有毒中間物質）",
+          "example": "You turn, your liver turns alcohol into something called acetaldehyde, and that is toxic.",
+          "highlight": "acetaldehyde"
+        },
+        {
+          "word": "painkiller",
+          "kkPhonetic": "/ˈpɛnˌkɪlɚ/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "止痛藥（用來舒緩宿醉後頭部昏沈與疼痛的藥品）",
+          "example": "I have absolutely nothing against popping a couple of painkillers to help ease that foggy head.",
+          "highlight": "painkillers"
+        },
+        {
+          "word": "enzyme",
+          "kkPhonetic": "/ˈɛnzaɪm/",
+          "partOfSpeech": "noun",
+          "level": "B2",
+          "meaningZh": "酵素（人體體內用來加速分解酒精與毒素的蛋白質）",
+          "example": "So, some people's livers and the proteins in them called enzymes inside your liver will just break down that alcohol much more quickly than other people.",
+          "highlight": "enzymes"
+        },
+        {
+          "word": "northern Europe",
+          "kkPhonetic": "/ˈnɔrðɚn ˈjʊrəp/",
+          "partOfSpeech": "noun",
+          "level": "B1",
+          "meaningZh": "北歐地區（節目中主持人提到當地一月的寒冷天氣與空氣，能在跑完步後給予身體迅速清醒的衝擊感）",
+          "example": "It's just like, the fresh air, particularly like January in northern Europe, cold, right?",
+          "highlight": "northern Europe"
+        }
+      ]
+    }
+  },
+  "spotifyUrl": "https://open.spotify.com/episode/3SIqk62fvNavQXOSG1mNgh"
+}
